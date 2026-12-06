@@ -98,11 +98,18 @@ def assemble(clips_dir, script, workdir, font_path):
 
     # chain clips: skip the duplicated first frame of every clip after the first
     inputs, filt = [], []
+    fps_in = manifest.get("fps", 24)
     for i, c in enumerate(clips):
         inputs += ["-i", str(c)]
         trim = "trim=start_frame=1," if i else ""
-        filt.append(f"[{i}:v]{trim}setpts=PTS-STARTPTS,fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase:"
-                    f"flags=lanczos,crop={W}:{H},setsar=1[v{i}]")
+        # stretch each clip (gentle slow motion, max 1.8x) to last as long as its spoken line
+        clip_len = max(0.5, manifest["clips"][i].get("frames", 49) / fps_in)
+        want = (timings[i]["end"] - timings[i]["start"] + GAP) if i < len(timings) else clip_len
+        if i == 0:
+            want += timings[0]["start"]
+        slow = min(1.8, max(1.0, want / clip_len))
+        filt.append(f"[{i}:v]{trim}setpts={slow:.3f}*(PTS-STARTPTS),fps={FPS},scale={W}:{H}:"
+                    f"force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},setsar=1[v{i}]")
     n = len(clips)
     total = audio_len + 0.6
     filt.append("".join(f"[v{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=0[cat]")
