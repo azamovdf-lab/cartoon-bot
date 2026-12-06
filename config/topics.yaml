@@ -1,0 +1,114 @@
+# Questions grouped by category. The planner picks from these every day and
+# learns which categories kids watch most. Add as many as you like.
+# When a category runs out, the AI suggests new questions for it automatically.
+
+space:
+  - Why does the Moon change shape?
+  - Why is the Sun so hot?
+  - What are stars made of?
+  - Why can't we see stars in the daytime?
+  - How do astronauts float in space?
+  - Why is Mars red?
+  - What is a shooting star?
+  - Why do we have day and night?
+  - How big is the Sun compared to Earth?
+  - Why does the Moon follow our car?
+animals:
+  - Why do cats purr?
+  - How do fish breathe underwater?
+  - Why do birds fly south in winter?
+  - How do bees make honey?
+  - Why do zebras have stripes?
+  - How do bats see in the dark?
+  - Why do dogs wag their tails?
+  - How does a caterpillar become a butterfly?
+  - Why do giraffes have long necks?
+  - How do penguins stay warm?
+weather:
+  - Why is the sky blue?
+  - Where does rain come from?
+  - How is a rainbow made?
+  - What makes thunder so loud?
+  - Why is snow white?
+  - Where does wind come from?
+  - Why are clouds white but rain clouds grey?
+  - Why is it cold in winter?
+  - What is fog?
+  - Why do puddles disappear?
+human_body:
+  - Why do we sleep?
+  - Why does my heart beat?
+  - Why do we sneeze?
+  - Why do we have bones?
+  - Why do we yawn?
+  - How do our eyes see colors?
+  - Why do we need to drink water?
+  - Why do baby teeth fall out?
+  - Why do we get goosebumps?
+  - How do our ears hear sounds?
+plants:
+  - How do plants drink water?
+  - Why are leaves green?
+  - Why do leaves change color in autumn?
+  - How does a seed grow into a plant?
+  - Why do flowers smell nice?
+  - Why do sunflowers turn to the sun?
+  - How do trees make air for us?
+  - Why do cacti have spikes?
+  - Where do seeds come from?
+  - How tall can a tree grow?
+water:
+  - Why does ice float?
+  - Why is the sea salty?
+  - Where does water go when it boils?
+  - Why do some things float and others sink?
+  - How do waves happen?
+  - Why does ice melt?
+  - What makes bubbles round?
+  - Why do our fingers get wrinkly in the bath?
+  - Where does tap water come from?
+  - Why do boats float?
+light_and_sound:
+  - Why do we have shadows?
+  - How does a mirror work?
+  - What is an echo?
+  - Why do we see lightning before thunder?
+  - How does light travel?
+  - Why do sunsets look orange?
+  - How does a whistle make sound?
+  - Why do glow sticks glow?
+  - Why do cats' eyes shine at night?
+  - How does a rainbow get its colors?
+machines:
+  - How do magnets work?
+  - How does a bicycle move?
+  - How do airplanes stay in the sky?
+  - How does a light bulb light up?
+  - How do robots know what to do?
+  - How does a rocket fly?
+  - How does a phone send my voice?
+  - Why do wheels make things easier to move?
+  - How does a fridge keep food cold?
+  - How does an elevator go up?
+earth:
+  - What is inside the Earth?
+  - Why do volcanoes erupt?
+  - How are mountains made?
+  - Where does sand come from?
+  - What is an earthquake?
+  - Why is the Earth round?
+  - How are rocks made?
+  - What are fossils?
+  - Why do we have seasons?
+  - Where do rivers go?
+food_science:
+  - Why does bread rise?
+  - Why does popcorn pop?
+  - Why do onions make us cry?
+  - How does milk become cheese?
+  - Why do bananas turn brown?
+  - Why is honey sticky?
+  - How does ice cream get cold and creamy?
+  - Why do lemons taste sour?
+  - Where does chocolate come from?
+  - Why do we need to eat vegetables?

@@ -1,0 +1,46 @@
+# ---- Show bible: the AI writer must follow this. Edit it to change the show. ----
+
+title: "Bolt's Big Questions"
+channel_tagline: "Fun science for curious kids!"
+age_range: "5-8"
+
+premise: >
+  Bolt is a small, friendly robot who crash-landed on Earth and lives with Mia,
+  a curious 7-year-old girl. Every episode Bolt asks a question about how the
+  world works, and Mia and Professor Owl help Bolt find the answer with a
+  simple, safe experiment or an adventure.
+
+characters:
+  bolt:
+    name: Bolt
+    role: hero
+    personality: curious, cheerful, a little clumsy, loves to say "Beep-boop, that's amazing!"
+    voice: am_puck
+    side: left
+    color: "#4FA3FF"
+  mia:
+    name: Mia
+    role: friend
+    personality: brave, smart, patient, explains things with everyday examples
+    voice: af_heart
+    side: right
+    color: "#FF7A9C"
+  owl:
+    name: Professor Owl
+    role: teacher
+    personality: wise, gentle, funny, says "Hoo-hoo! Let's find out!"
+    voice: bm_george
+    side: center
+    color: "#B98A4E"
+
+backgrounds: [lab, park, kitchen, space, garden, beach, bedroom, classroom]
+
+rules:
+  - Every episode answers ONE question correctly, at a level a 6-year-old understands.
+  - Use short sentences (max 15 words per line) and simple words.
+  - Repeat the key fact at least 3 times in different ways.
+  - Experiments must be safe for kids; always say "ask a grown-up to help" when using water, heat, scissors or the kitchen.
+  - No fire, knives, medicine, chemicals, dangerous stunts, scary monsters, violence, or mean jokes.
+  - No brand names, real celebrities, or copyrighted characters.
+  - End every episode with a quiz question to the viewer, a pause, then the answer.
+  - Characters are kind to each other. Mistakes are fun, not shameful.

@@ -1,0 +1,39 @@
+# ---- Main settings for the daily cartoon pipeline ----
+
+video:
+  target_minutes: 50          # total length of the daily video
+  width: 1920
+  height: 1080
+  fps: 24
+  max_episodes: 12            # hard stop when filling up to target_minutes
+
+llm:
+  provider: gemini
+  # Free model from https://aistudio.google.com. If Google renames/retires it,
+  # just change this line (e.g. to the newest "flash" model listed in AI Studio).
+  model: gemini-2.5-flash
+  max_retries: 3              # re-write an episode if the AI reviewer rejects it
+
+voices:                       # Kokoro TTS voice per character (see show.yaml)
+  engine: kokoro              # kokoro | espeak (fallback) | mock (silent test)
+  speed: 0.92                 # slightly slow for small kids
+
+planner:                      # picks one category (theme) per day, learns from views
+  ucb_c: 1.0                  # higher = test rarely-used categories more often
+  min_videos_for_score: 2     # smoothing: a category's score is trusted after ~2 videos
+
+shorts:                       # run_shorts.py (main mode)
+  per_run: 1                  # Shorts made per daily run (raise after the Kaggle benchmark)
+  video_model: fastwan22_5b   # set from the benchmark result: fastwan22_5b | wan22_ti2v_5b | ltx_video_2b
+  kaggle_user: dfazamov
+  kaggle_kernel: cartoon-shorts-gpu
+  kaggle_timeout_min: 150
+  hero_height: 0.55           # hero size in the first frame (share of screen height)
+
+youtube:
+  upload: true
+  privacy: public             # unverified API projects are forced to private by YouTube
+  made_for_kids: true
+  category_id: "27"           # 27 = Education
+  publish_hour_utc: 13        # 13:00 UTC = 8 AM US Eastern (kids' morning)
+  default_language: en
