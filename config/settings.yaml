@@ -9,9 +9,9 @@ video:
 
 llm:
   provider: gemini
-  # Free model from https://aistudio.google.com. If Google renames/retires it,
-  # just change this line (e.g. to the newest "flash" model listed in AI Studio).
-  model: gemini-2.5-flash
+  # Free models from https://aistudio.google.com, tried in order. If Google retires one
+  # (HTTP 404), the bot automatically moves on to the next.
+  model: [gemini-3.5-flash-lite, gemini-3.5-flash, gemini-3-flash, gemini-2.5-flash-lite]
   max_retries: 3              # re-write an episode if the AI reviewer rejects it
 
 voices:                       # Kokoro TTS voice per character (see show.yaml)
