@@ -1,0 +1,87 @@
+{
+ "updated": "2026-12-06T12:36:25Z",
+ "chosen": "human_body",
+ "method": "UCB1 bandit on log(7-day views)",
+ "table": [
+  {
+   "category": "space",
+   "videos": 0,
+   "avg_reward": null,
+   "smoothed": 0.0,
+   "bonus": 0.833,
+   "score": 0.833
+  },
+  {
+   "category": "animals",
+   "videos": 0,
+   "avg_reward": null,
+   "smoothed": 0.0,
+   "bonus": 0.833,
+   "score": 0.833
+  },
+  {
+   "category": "weather",
+   "videos": 0,
+   "avg_reward": null,
+   "smoothed": 0.0,
+   "bonus": 0.833,
+   "score": 0.833
+  },
+  {
+   "category": "human_body",
+   "videos": 0,
+   "avg_reward": null,
+   "smoothed": 0.0,
+   "bonus": 0.833,
+   "score": 0.833
+  },
+  {
+   "category": "plants",
+   "videos": 0,
+   "avg_reward": null,
+   "smoothed": 0.0,
+   "bonus": 0.833,
+   "score": 0.833
+  },
+  {
+   "category": "water",
+   "videos": 0,
+   "avg_reward": null,
+   "smoothed": 0.0,
+   "bonus": 0.833,
+   "score": 0.833
+  },
+  {
+   "category": "light_and_sound",
+   "videos": 0,
+   "avg_reward": null,
+   "smoothed": 0.0,
+   "bonus": 0.833,
+   "score": 0.833
+  },
+  {
+   "category": "machines",
+   "videos": 0,
+   "avg_reward": null,
+   "smoothed": 0.0,
+   "bonus": 0.833,
+   "score": 0.833
+  },
+  {
+   "category": "earth",
+   "videos": 0,
+   "avg_reward": null,
+   "smoothed": 0.0,
+   "bonus": 0.833,
+   "score": 0.833
+  },
+  {
+   "category": "food_science",
+   "videos": 0,
+   "avg_reward": null,
+   "smoothed": 0.0,
+   "bonus": 0.833,
+   "score": 0.833
+  }
+ ]
+}

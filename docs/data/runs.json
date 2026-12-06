@@ -1,0 +1,43 @@
+[
+ {
+  "id": "2026-12-06-1236",
+  "started": "2026-12-06T12:36:25Z",
+  "status": "failed",
+  "stages": [
+   {
+    "name": "analytics",
+    "status": "skip",
+    "detail": "no videos yet",
+    "seconds": 0.1
+   },
+   {
+    "name": "script",
+    "status": "warn",
+    "detail": "no good draft for: Why do we sleep?",
+    "seconds": 0.4
+   },
+   {
+    "name": "script",
+    "status": "warn",
+    "detail": "no good draft for: Why does my heart beat?",
+    "seconds": 0.4
+   },
+   {
+    "name": "script",
+    "status": "warn",
+    "detail": "no good draft for: Why do we sneeze?",
+    "seconds": 0.4
+   },
+   {
+    "name": "error",
+    "status": "fail",
+    "detail": "no script passed the judge",
+    "seconds": 0.0
+   }
+  ],
+  "episodes": [],
+  "video": null,
+  "error": "no script passed the judge",
+  "finished": "2026-12-06T12:36:26Z"
+ }
+]
