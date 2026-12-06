@@ -25,9 +25,24 @@ def ask_json(prompt, system="", temperature=0.9, retries=4):
     }
     if system:
         body["systemInstruction"] = {"parts": [{"text": system}]}
-    url = API.format(model=SETTINGS["llm"]["model"], key=key)
+    models = SETTINGS["llm"]["model"]
+    models = [models] if isinstance(models, str) else list(models)
     data = json.dumps(body).encode()
+    last = None
+    for model in models:
+        try:
+            return _call(API.format(model=model, key=key), data, retries)
+        except _ModelGone as e:
+            last = f"{model}: {e}"
+            print(f"  model {model} unavailable, trying next", flush=True)
+    raise LLMError(f"no available Gemini model ({last})")
 
+
+class _ModelGone(Exception):
+    pass
+
+
+def _call(url, data, retries):
     last = None
     for attempt in range(retries):
         try:
@@ -38,6 +53,8 @@ def ask_json(prompt, system="", temperature=0.9, retries=4):
             return json.loads(text)
         except urllib.error.HTTPError as e:
             last = f"HTTP {e.code}: {e.read()[:300]!r}"
+            if e.code == 404:                      # model retired -> caller tries the next model
+                raise _ModelGone(last)
             if e.code in (429, 500, 503):          # rate limit / busy -> wait and retry
                 time.sleep(20 * (attempt + 1))
                 continue
