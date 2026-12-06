@@ -39,5 +39,70 @@
   "video": null,
   "error": "no script passed the judge",
   "finished": "2026-12-06T12:36:26Z"
+ },
+ {
+  "id": "2026-12-06-1245",
+  "started": "2026-12-06T12:45:40Z",
+  "status": "ok",
+  "stages": [
+   {
+    "name": "analytics",
+    "status": "skip",
+    "detail": "no videos yet",
+    "seconds": 0.1
+   },
+   {
+    "name": "script",
+    "status": "ok",
+    "detail": "[space] Why Does the Moon Change Shape? (judge total 53)",
+    "seconds": 11.5
+   },
+   {
+    "name": "clips",
+    "status": "ok",
+    "detail": "9 AI clips, 66 min on Kaggle GPU",
+    "seconds": 3933.9
+   },
+   {
+    "name": "render",
+    "status": "ok",
+    "detail": "30s Short, 15.4 MB",
+    "seconds": 31.1
+   },
+   {
+    "name": "upload",
+    "status": "ok",
+    "detail": "https://youtube.com/shorts/mRZ8g-o0_tM",
+    "seconds": 2.1
+   }
+  ],
+  "episodes": [],
+  "video": {
+   "run_id": "2026-12-06-1245-0",
+   "format": "short",
+   "title": "Why Does the Moon Change Shape?",
+   "category": "space",
+   "question": "Why does the Moon change shape?",
+   "seconds": 30,
+   "gpu_minutes": 65.5,
+   "judge": {
+    "draft": 0,
+    "funny": 7,
+    "clear": 9,
+    "correct": 10,
+    "safe": 10,
+    "hook": 8,
+    "animatable": 9,
+    "total": 53,
+    "note": "Engaging humor, clear explanation, accurate science, safe for kids, strong hook, and simple actions."
+   },
+   "thumb": "data/thumbs/2026-12-06-1245-0.jpg",
+   "youtube_id": "mRZ8g-o0_tM",
+   "published_at": "2026-12-07T13:00:00Z",
+   "stats": {},
+   "history": []
+  },
+  "error": null,
+  "finished": "2026-12-06T13:51:58Z"
  }
 ]

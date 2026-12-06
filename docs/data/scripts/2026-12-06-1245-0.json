@@ -1,0 +1,92 @@
+{
+ "title": "Why Does the Moon Change Shape?",
+ "background_prompt": "A cozy child bedroom at night, a large window showing a starry night sky with a crescent moon, colorful toys on shelves, soft warm lighting, simple cartoon style",
+ "lines": [
+  {
+   "speaker": "bolt",
+   "text": "Why does the Moon change shape?"
+  },
+  {
+   "speaker": "bolt",
+   "text": "Did the Moon go on a diet?"
+  },
+  {
+   "speaker": "mia",
+   "text": "No Bolt, the Moon does not change shape at all."
+  },
+  {
+   "speaker": "owl",
+   "text": "Hoo-hoo! Sunlight just shows different parts of it!"
+  },
+  {
+   "speaker": "mia",
+   "text": "Like a flashlight on a ball in a dark room."
+  },
+  {
+   "speaker": "bolt",
+   "text": "So sunlight just lights up parts of the Moon."
+  },
+  {
+   "speaker": "bolt",
+   "text": "Beep-boop, that is amazing!"
+  },
+  {
+   "speaker": "owl",
+   "text": "Quiz time! Does the Moon actually change its shape?"
+  },
+  {
+   "speaker": "mia",
+   "text": "Pause and think... Nope, it stays round!"
+  }
+ ],
+ "shots": [
+  {
+   "prompt": "Bolt waves hello and looks up with wide curious eyes"
+  },
+  {
+   "prompt": "Bolt pinches his own tummy and looks confused"
+  },
+  {
+   "prompt": "Bolt shakes his head and points up"
+  },
+  {
+   "prompt": "Bolt flaps his arms happily and spins in a circle"
+  },
+  {
+   "prompt": "Bolt holds up a round ball and smiles"
+  },
+  {
+   "prompt": "Bolt nods his head up and down"
+  },
+  {
+   "prompt": "Bolt raises both hands in joy and jumps slightly"
+  },
+  {
+   "prompt": "Bolt cups his hands around his mouth as if asking a question"
+  },
+  {
+   "prompt": "Bolt points at the viewer and winks playfully"
+  }
+ ],
+ "key_fact": "The Moon stays the same round shape, but sunlight lights up different parts of it.",
+ "on_screen": [
+  "MOON SHAPES",
+  "SUNLIGHT",
+  "STAYS ROUND"
+ ],
+ "question": "Why does the Moon change shape?",
+ "review": {
+  "judge": {
+   "draft": 0,
+   "funny": 7,
+   "clear": 9,
+   "correct": 10,
+   "safe": 10,
+   "hook": 8,
+   "animatable": 9,
+   "total": 53,
+   "note": "Engaging humor, clear explanation, accurate science, safe for kids, strong hook, and simple actions."
+  },
+  "drafts": 3
+ }
+}
