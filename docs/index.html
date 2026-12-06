@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cartoon Bot Dashboard</title>
+<style>
+.viz-root{color-scheme:light;
+  --bg:#f6f7fb;--surface-1:#ffffff;--border:#e4e6ee;--text-primary:#191919;--text-secondary:#666666;
+  --series-1:#257de0;--grid:#eceef3;--good:#0a8a3a;--warn:#b26b00;--bad:#c8312e;--skip:#7a7a85;--chip:#f0f2f7}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])) .viz-root{color-scheme:dark;
+  --bg:#111214;--surface-1:#191919;--border:#2c2e33;--text-primary:#efefef;--text-secondary:#9c9c9c;
+  --series-1:#338ced;--grid:#26282d;--good:#3cc46a;--warn:#e0a03a;--bad:#eb6263;--skip:#8a8a93;--chip:#23252a}}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.viz-root{background:var(--bg);color:var(--text-primary);min-height:100vh;padding:24px}
+.wrap{max-width:1150px;margin:0 auto}
+header{display:flex;flex-wrap:wrap;align-items:baseline;gap:12px;justify-content:space-between;margin-bottom:18px}
+h1{font-size:24px;margin:0}
+h2{font-size:16px;margin:0 0 12px}
+.muted{color:var(--text-secondary);font-size:13px}
+.card{background:var(--surface-1);border:1px solid var(--border);border-radius:14px;padding:18px;margin-bottom:16px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:16px}
+.tile{background:var(--surface-1);border:1px solid var(--border);border-radius:14px;padding:14px 16px}
+.tile .v{font-size:28px;font-weight:700;font-variant-numeric:tabular-nums}
+.tile .l{color:var(--text-secondary);font-size:13px}
+.grid2{display:grid;grid-template-columns:1.3fr 1fr;gap:16px}
+@media(max-width:860px){.grid2{grid-template-columns:1fr}}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:2px 10px;border-radius:99px;font-size:12px;font-weight:600;background:var(--chip)}
+.ok{color:var(--good)}.warn{color:var(--warn)}.fail{color:var(--bad)}.skip,.running{color:var(--skip)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{color:var(--text-secondary);font-weight:500;text-align:left;padding:8px 6px;border-bottom:1px solid var(--border);white-space:nowrap}
+td{padding:8px 6px;border-bottom:1px solid var(--border);vertical-align:middle}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.thumb{width:40px;height:71px;object-fit:cover;border-radius:6px;background:var(--chip);display:block}
+a{color:var(--series-1)}
+.bar-row{display:grid;grid-template-columns:130px 1fr 54px;gap:10px;align-items:center;margin:7px 0;font-size:13px}
+.bar-track{height:14px;position:relative}
+.bar{height:14px;background:var(--series-1);border-radius:0 4px 4px 0;opacity:.45}
+.bar.pick{opacity:1}
+.chart{position:relative}
+.tip{position:absolute;pointer-events:none;background:var(--surface-1);border:1px solid var(--border);border-radius:8px;padding:6px 9px;font-size:12px;box-shadow:0 4px 14px rgba(0,0,0,.12);display:none;white-space:nowrap}
+.stages{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.stage{font-size:12px;padding:2px 8px;border-radius:6px;background:var(--chip)}
+details summary{cursor:pointer}
+.script-line{margin:3px 0}.who{font-weight:600}
+.empty{color:var(--text-secondary);padding:20px;text-align:center}
+.tabs{display:flex;gap:6px;margin-bottom:10px}
+.tabs button{border:1px solid var(--border);background:var(--surface-1);color:var(--text-primary);border-radius:8px;padding:4px 10px;cursor:pointer;font-size:13px}
+.tabs button[aria-pressed=true]{background:var(--series-1);color:#fff;border-color:var(--series-1)}
+#demo{display:none;background:#fff4d6;color:#6b4b00;padding:8px 12px;border-radius:10px;margin-bottom:14px;font-size:13px}
+</style>
+</head>
+<body>
+<div class="viz-root">
+<div class="wrap">
+  <div id="demo">Showing demo data: no runs yet. Real numbers appear after the first daily run.</div>
+  <header>
+    <div><h1 id="title">Cartoon Bot</h1><div class="muted" id="subtitle">Automated kids' science Shorts</div></div>
+    <div id="status"></div>
+  </header>
+
+  <div class="tiles" id="tiles"></div>
+
+  <div class="grid2">
+    <div class="card">
+      <h2>Channel views over time</h2>
+      <div class="tabs" id="metricTabs">
+        <button data-m="views" aria-pressed="true">Total views</button>
+        <button data-m="subscribers" aria-pressed="false">Subscribers</button>
+      </div>
+      <div class="chart" id="chart"></div>
+    </div>
+    <div class="card">
+      <h2>Topic algorithm <span class="muted" id="algoNote"></span></h2>
+      <div class="muted" style="margin-bottom:8px">Score = average result (log of 7-day views) + exploration bonus for less-tested topics. The highest score is chosen next.</div>
+      <div id="algo"></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Videos</h2>
+    <div style="overflow-x:auto"><table id="videos"></table></div>
+  </div>
+
+  <div class="card">
+    <h2>Pipeline runs</h2>
+    <div id="runs"></div>
+  </div>
+</div>
+</div>
+
+<script>
+const $ = s => document.querySelector(s);
+const fmt = n => n == null ? "–" : n >= 1e6 ? (n/1e6).toFixed(1)+"M" : n >= 1e4 ? (n/1e3).toFixed(1)+"K" : n.toLocaleString();
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const STATUS = {ok:["✓","ok"],warn:["!","warn"],fail:["✕","fail"],failed:["✕","fail"],skip:["–","skip"],running:["…","running"]};
+const pill = s => { const [i,c] = STATUS[s] || ["?","skip"]; return `<span class="pill ${c}">${i} ${esc(s)}</span>`; };
+
+async function load(name, def){ try{ const r = await fetch("data/"+name+"?t="+Date.now()); return r.ok ? await r.json() : def; }catch(e){ return def; } }
+
+function demoData(){
+  const cats=["space","animals","weather","water","food_science","machines"], d0=Date.now()-20*864e5;
+  const videos=[], hist=[];
+  let views=0, subs=0;
+  for(let i=0;i<20;i++){
+    const cat=cats[i%cats.length], v=Math.round(300+Math.random()*2500*(cat==="animals"?2:1));
+    views+=v; subs+=Math.round(v/90);
+    const date=new Date(d0+i*864e5).toISOString();
+    hist.push({date:date.slice(0,10),views,subscribers:subs});
+    videos.push({run_id:"demo"+i,format:"short",title:`Demo Short #${i+1}: why does it happen?`,category:cat,seconds:32,
+      published_at:date,youtube_id:null,judge:{total:40+Math.round(Math.random()*15)},stats:{views:v,likes:Math.round(v/30),avg_view_pct:55+Math.random()*40}});
+  }
+  const table=cats.map((c,i)=>({category:c,videos:4-i%3,avg_reward:+(6+Math.random()*1.5).toFixed(2),smoothed:+(6+Math.random()).toFixed(2),bonus:+(0.4+i*0.1).toFixed(2)}))
+    .map(r=>({...r,score:+(r.smoothed+r.bonus).toFixed(2)})).sort((a,b)=>b.score-a.score);
+  return {videos, channel:{info:{title:"Demo channel"},history:hist},
+    algo:{chosen:table[0].category,method:"UCB1",table},
+    runs:[{id:"demo-run",status:"ok",started:new Date().toISOString(),stages:[{name:"script",status:"ok",detail:"[animals] Why do cats purr?",seconds:41},{name:"clips",status:"ok",detail:"7 AI clips, 38 min on Kaggle GPU",seconds:2280},{name:"render",status:"ok",detail:"31s Short",seconds:22},{name:"upload",status:"ok",detail:"",seconds:9}]}]};
+}
+
+function tiles(videos, channel){
+  const info = channel.info || {}, pub = videos.filter(v => v.youtube_id);
+  const vs = videos.map(v => (v.stats||{}).views).filter(x => x != null);
+  const ret = videos.map(v => (v.stats||{}).avg_view_pct).filter(x => x != null);
+  const t = [
+    [fmt(info.subscriberCount ?? (channel.history?.at(-1)?.subscribers)), "Subscribers"],
+    [fmt(info.viewCount ?? (channel.history?.at(-1)?.views)), "Total channel views"],
+    [fmt(pub.length || videos.length), "Videos made"],
+    [vs.length ? fmt(Math.round(vs.reduce((a,b)=>a+b,0)/vs.length)) : "–", "Avg views per video"],
+    [ret.length ? Math.round(ret.reduce((a,b)=>a+b,0)/ret.length)+"%" : "–", "Avg % watched"],
+  ];
+  $("#tiles").innerHTML = t.map(([v,l]) => `<div class="tile"><div class="v">${v}</div><div class="l">${l}</div></div>`).join("");
+}
+
+function lineChart(el, pts, label){
+  if (pts.length < 2){ el.innerHTML = `<div class="empty">Not enough data yet: the chart starts after 2 days of stats.</div>`; return; }
+  const W = el.clientWidth || 600, H = 240, m = {l:46,r:14,t:10,b:26};
+  const xs = pts.map((p,i)=>i), ys = pts.map(p=>p.y), ymax = Math.max(...ys)*1.1 || 1;
+  const X = i => m.l + i*(W-m.l-m.r)/(pts.length-1), Y = v => H-m.b - v*(H-m.t-m.b)/ymax;
+  const ticks = [0,.25,.5,.75,1].map(f => f*ymax);
+  const step = Math.max(1, Math.ceil(pts.length/6));
+  let svg = `<svg width="${W}" height="${H}" role="img" aria-label="${label} over time">`;
+  ticks.forEach(t => svg += `<line x1="${m.l}" x2="${W-m.r}" y1="${Y(t)}" y2="${Y(t)}" stroke="var(--grid)"/><text x="${m.l-6}" y="${Y(t)+4}" text-anchor="end" font-size="11" fill="var(--text-secondary)">${fmt(Math.round(t))}</text>`);
+  pts.forEach((p,i) => { if (i%step===0 || i===pts.length-1) svg += `<text x="${X(i)}" y="${H-8}" text-anchor="middle" font-size="11" fill="var(--text-secondary)">${p.x.slice(5)}</text>`; });
+  svg += `<path d="${pts.map((p,i)=>(i?"L":"M")+X(i)+","+Y(p.y)).join("")}" fill="none" stroke="var(--series-1)" stroke-width="2" stroke-linejoin="round"/>`;
+  svg += `<line id="xh" y1="${m.t}" y2="${H-m.b}" stroke="var(--text-secondary)" stroke-dasharray="3 3" visibility="hidden"/><circle id="dot" r="5" fill="var(--series-1)" stroke="var(--surface-1)" stroke-width="2" visibility="hidden"/>`;
+  svg += `<rect x="${m.l}" y="0" width="${W-m.l-m.r}" height="${H}" fill="transparent" id="hit"/></svg><div class="tip" id="tip"></div>`;
+  el.innerHTML = svg;
+  const hit = el.querySelector("#hit"), tip = el.querySelector("#tip"), xh = el.querySelector("#xh"), dot = el.querySelector("#dot");
+  hit.addEventListener("mousemove", e => {
+    const r = el.getBoundingClientRect(), i = Math.max(0, Math.min(pts.length-1, Math.round((e.clientX-r.left-m.l)/((W-m.l-m.r)/(pts.length-1)))));
+    xh.setAttribute("x1",X(i)); xh.setAttribute("x2",X(i)); xh.setAttribute("visibility","visible");
+    dot.setAttribute("cx",X(i)); dot.setAttribute("cy",Y(pts[i].y)); dot.setAttribute("visibility","visible");
+    tip.style.display="block"; tip.innerHTML = `<b>${pts[i].x}</b><br>${label}: ${pts[i].y.toLocaleString()}`;
+    tip.style.left = Math.min(X(i)+10, W-140)+"px"; tip.style.top = (Y(pts[i].y)-40)+"px";
+  });
+  hit.addEventListener("mouseleave", () => { tip.style.display="none"; xh.setAttribute("visibility","hidden"); dot.setAttribute("visibility","hidden"); });
+}
+
+function algo(a){
+  if (!a || !a.table){ $("#algo").innerHTML = `<div class="empty">Appears after the first run.</div>`; return; }
+  const max = Math.max(...a.table.map(r=>r.score)) || 1;
+  $("#algoNote").textContent = a.chosen ? `· next: ${a.chosen.replace(/_/g," ")}` : "";
+  $("#algo").innerHTML = a.table.map(r => `<div class="bar-row" title="videos: ${r.videos} · avg result: ${r.avg_reward ?? "–"} · bonus: ${r.bonus}">
+      <div>${esc(r.category.replace(/_/g," "))}${r.category===a.chosen?" ★":""}</div>
+      <div class="bar-track"><div class="bar ${r.category===a.chosen?"pick":""}" style="width:${(r.score/max*100).toFixed(1)}%"></div></div>
+      <div class="n" style="text-align:right">${r.score.toFixed(2)}</div></div>`).join("") +
+    `<div class="muted" style="margin-top:6px">★ = chosen for the next video · hover a row for details</div>`;
+}
+
+function videosTable(videos){
+  if (!videos.length){ $("#videos").innerHTML = `<tr><td class="empty">No videos yet.</td></tr>`; return; }
+  const rows = videos.slice().reverse().map(v => {
+    const s = v.stats || {}, link = v.youtube_id ? `https://youtube.com/${v.format==="short"?"shorts/":"watch?v="}${v.youtube_id}` : null;
+    return `<tr><td>${v.thumb?`<img class="thumb" src="${esc(v.thumb)}" alt="" loading="lazy">`:""}</td>
+      <td>${link?`<a href="${link}" target="_blank" rel="noopener">${esc(v.title)}</a>`:esc(v.title)}<div class="muted">${esc((v.category||"").replace(/_/g," "))} · ${(v.published_at||"").slice(0,10)}${s.privacy&&s.privacy!=="public"?" · "+esc(s.privacy):""}</div></td>
+      <td class="n">${fmt(s.views)}</td><td class="n">${fmt(s.likes)}</td>
+      <td class="n">${s.avg_view_pct!=null?Math.round(s.avg_view_pct)+"%":"–"}</td>
+      <td class="n">${v.judge?.total ?? "–"}</td><td class="n">${v.gpu_minutes ?? "–"}</td></tr>`;
+  }).join("");
+  $("#videos").innerHTML = `<tr><th></th><th>Video</th><th class="n">Views</th><th class="n">Likes</th><th class="n">% watched</th><th class="n">AI judge</th><th class="n">GPU min</th></tr>${rows}`;
+}
+
+async function runsList(runs){
+  if (!runs.length){ $("#runs").innerHTML = `<div class="empty">No runs yet.</div>`; return; }
+  $("#runs").innerHTML = runs.slice(-15).reverse().map(r => `<details class="card" style="padding:12px;margin-bottom:8px">
+    <summary>${pill(r.status)} <b>${esc(r.id)}</b> <span class="muted">${esc((r.started||"").replace("T"," ").slice(0,16))} UTC</span>
+      ${r.error?`<div class="fail" style="font-size:13px">${esc(r.error)}</div>`:""}</summary>
+    <div class="stages">${(r.stages||[]).map(s=>`<span class="stage"><span class="${(STATUS[s.status]||[])[1]||""}">${(STATUS[s.status]||["?"])[0]}</span> ${esc(s.name)} <span class="muted">${s.seconds}s</span></span>`).join("")}</div>
+    <div style="font-size:13px;margin-top:8px">${(r.stages||[]).filter(s=>s.detail).map(s=>`<div><b>${esc(s.name)}:</b> ${esc(s.detail)}</div>`).join("")}</div>
+    <div class="script" data-id="${esc(r.id)}"></div></details>`).join("");
+  document.querySelectorAll("#runs details").forEach(d => d.addEventListener("toggle", async () => {
+    const box = d.querySelector(".script"); if (!d.open || box.dataset.done) return; box.dataset.done = 1;
+    for (const id of [box.dataset.id, box.dataset.id+"-0"]) {
+      const s = await load("scripts/"+id+".json", null);
+      if (s && s.lines){ box.innerHTML = `<h2 style="margin-top:10px">Script: ${esc(s.title)}</h2>` + s.lines.map(l=>`<div class="script-line"><span class="who">${esc(l.speaker)}:</span> ${esc(l.text)}</div>`).join(""); return; }
+    }
+  }));
+}
+
+(async () => {
+  let videos = await load("videos.json", []), channel = await load("channel.json", {history:[]}),
+      algoData = await load("algorithm.json", null), runs = await load("runs.json", []);
+  if (!videos.length && !runs.length){ const d = demoData(); ({videos, channel, runs} = d); algoData = d.algo; $("#demo").style.display="block"; }
+  if (channel.info?.title) $("#title").textContent = channel.info.title;
+  const last = runs.at(-1);
+  $("#status").innerHTML = last ? `Last run ${pill(last.status)} <span class="muted">${esc((last.started||"").slice(0,16).replace("T"," "))} UTC</span>` : "";
+  tiles(videos, channel); algo(algoData); videosTable(videos); runsList(runs);
+  let metric = "views";
+  const draw = () => lineChart($("#chart"), (channel.history||[]).map(h => ({x:h.date, y:+h[metric]||0})), metric==="views"?"Total views":"Subscribers");
+  draw(); addEventListener("resize", draw);
+  document.querySelectorAll("#metricTabs button").forEach(b => b.onclick = () => {
+    metric = b.dataset.m; document.querySelectorAll("#metricTabs button").forEach(x => x.setAttribute("aria-pressed", x===b)); draw(); });
+})();
+</script>
+</body>
+</html>
