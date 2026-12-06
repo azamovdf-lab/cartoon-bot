@@ -1,0 +1,86 @@
+name: Daily Shorts
+
+on:
+  schedule:
+    - cron: "17 4 * * *"       # every day 04:17 UTC (09:17 Tashkent)
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "full | mock | benchmark"
+        default: full
+      count:
+        description: "how many Shorts"
+        default: "1"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: shorts
+  cancel-in-progress: false
+
+jobs:
+  shorts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: System tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg espeak-ng fonts-dejavu-core
+          mkdir -p assets/fonts
+          ls assets/fonts/*.ttf >/dev/null 2>&1 || curl -sL -o assets/fonts/Fredoka.ttf \
+            "https://github.com/google/fonts/raw/main/ofl/fredoka/Fredoka%5Bwdth%2Cwght%5D.ttf" || true
+
+      - name: Cache voice model
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: kokoro-v1
+
+      - name: Python packages
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements.txt "kaggle>=1.8" six
+
+      - name: Run
+        run: |
+          MODE="${{ github.event.inputs.mode || 'full' }}"
+          COUNT="${{ github.event.inputs.count || '1' }}"
+          if [ "$MODE" = "mock" ]; then python run_shorts.py --mock
+          elif [ "$MODE" = "benchmark" ]; then python -c "from pipeline import kaggle_runner as k; d,m=k.run_clips({'shots':[]}, 'work', mode='benchmark'); print(open(f'{d}/benchmark.json').read())"
+          else python run_shorts.py --count "$COUNT"; fi
+
+      - name: Keep outputs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: shorts-output
+          path: |
+            output/*.mp4
+            work/**/benchmark.json
+            work/**/bench_*
+          if-no-files-found: ignore
+          retention-days: 5
+
+      - name: Save dashboard data
+        if: always()
+        run: |
+          git config user.name "cartoon-bot"
+          git config user.email "cartoon-bot@users.noreply.github.com"
+          git add docs/data
+          git commit -m "Shorts run $(date -u +%F)" || exit 0
+          git pull --rebase -q || true
+          git push
