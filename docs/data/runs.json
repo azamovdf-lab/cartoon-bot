@@ -127,5 +127,70 @@
   "video": null,
   "error": "'list' object has no attribute 'get'",
   "finished": "2026-12-07T05:29:54Z"
+ },
+ {
+  "id": "2026-12-08-0519",
+  "started": "2026-12-08T05:19:39Z",
+  "status": "ok",
+  "stages": [
+   {
+    "name": "analytics",
+    "status": "warn",
+    "detail": "'bool' object has no attribute 'isdigit'",
+    "seconds": 1.6
+   },
+   {
+    "name": "script",
+    "status": "ok",
+    "detail": "[machines] How do magnets work? Bolt's Big Questions (judge total 51)",
+    "seconds": 62.4
+   },
+   {
+    "name": "clips",
+    "status": "ok",
+    "detail": "10 AI clips, 73 min on Kaggle GPU",
+    "seconds": 4355.7
+   },
+   {
+    "name": "render",
+    "status": "ok",
+    "detail": "34s Short, 16.5 MB",
+    "seconds": 20.7
+   },
+   {
+    "name": "upload",
+    "status": "ok",
+    "detail": "https://youtube.com/shorts/0l6trivid8k",
+    "seconds": 2.6
+   }
+  ],
+  "episodes": [],
+  "video": {
+   "run_id": "2026-12-08-0519-0",
+   "format": "short",
+   "title": "How do magnets work? Bolt's Big Questions",
+   "category": "machines",
+   "question": "How do magnets work?",
+   "seconds": 34,
+   "gpu_minutes": 72.6,
+   "judge": {
+    "draft": 1,
+    "funny": 8,
+    "clear": 8,
+    "correct": 9,
+    "safe": 9,
+    "hook": 8,
+    "animatable": 9,
+    "total": 51,
+    "note": "Very funny with great visual gags (pancake on head) and clear explanation for kids."
+   },
+   "thumb": "data/thumbs/2026-12-08-0519-0.jpg",
+   "youtube_id": "0l6trivid8k",
+   "published_at": "2026-12-08T13:00:00Z",
+   "stats": {},
+   "history": []
+  },
+  "error": null,
+  "finished": "2026-12-08T06:33:42Z"
  }
 ]

@@ -23,5 +23,30 @@
   "published_at": "2026-12-07T13:00:00Z",
   "stats": {},
   "history": []
+ },
+ {
+  "run_id": "2026-12-08-0519-0",
+  "format": "short",
+  "title": "How do magnets work? Bolt's Big Questions",
+  "category": "machines",
+  "question": "How do magnets work?",
+  "seconds": 34,
+  "gpu_minutes": 72.6,
+  "judge": {
+   "draft": 1,
+   "funny": 8,
+   "clear": 8,
+   "correct": 9,
+   "safe": 9,
+   "hook": 8,
+   "animatable": 9,
+   "total": 51,
+   "note": "Very funny with great visual gags (pancake on head) and clear explanation for kids."
+  },
+  "thumb": "data/thumbs/2026-12-08-0519-0.jpg",
+  "youtube_id": "0l6trivid8k",
+  "published_at": "2026-12-08T13:00:00Z",
+  "stats": {},
+  "history": []
  }
 ]
