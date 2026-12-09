@@ -192,5 +192,70 @@
   },
   "error": null,
   "finished": "2026-12-08T06:33:42Z"
+ },
+ {
+  "id": "2026-12-09-0551",
+  "started": "2026-12-09T05:51:02Z",
+  "status": "ok",
+  "stages": [
+   {
+    "name": "analytics",
+    "status": "warn",
+    "detail": "'bool' object has no attribute 'isdigit'",
+    "seconds": 0.7
+   },
+   {
+    "name": "script",
+    "status": "ok",
+    "detail": "[human_body] Why do we sleep? (judge total 51)",
+    "seconds": 42.0
+   },
+   {
+    "name": "clips",
+    "status": "ok",
+    "detail": "10 AI clips, 74 min on Kaggle GPU",
+    "seconds": 4433.5
+   },
+   {
+    "name": "render",
+    "status": "ok",
+    "detail": "32s Short, 16.7 MB",
+    "seconds": 28.2
+   },
+   {
+    "name": "upload",
+    "status": "ok",
+    "detail": "https://youtube.com/shorts/HEXqhLTqDac",
+    "seconds": 2.6
+   }
+  ],
+  "episodes": [],
+  "video": {
+   "run_id": "2026-12-09-0551-0",
+   "format": "short",
+   "title": "Why do we sleep?",
+   "category": "human_body",
+   "question": "Why do we sleep?",
+   "seconds": 32,
+   "gpu_minutes": 73.9,
+   "judge": {
+    "draft": 0,
+    "funny": 7,
+    "clear": 8,
+    "correct": 9,
+    "safe": 10,
+    "hook": 8,
+    "animatable": 9,
+    "total": 51,
+    "note": "Good flow, funny physical comedy with the toy box and flamingo pose, safe and clear."
+   },
+   "thumb": "data/thumbs/2026-12-09-0551-0.jpg",
+   "youtube_id": "HEXqhLTqDac",
+   "published_at": "2026-12-09T13:00:00Z",
+   "stats": {},
+   "history": []
+  },
+  "error": null,
+  "finished": "2026-12-09T07:06:08Z"
  }
 ]

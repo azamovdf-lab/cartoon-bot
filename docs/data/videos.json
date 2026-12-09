@@ -48,5 +48,30 @@
   "published_at": "2026-12-08T13:00:00Z",
   "stats": {},
   "history": []
+ },
+ {
+  "run_id": "2026-12-09-0551-0",
+  "format": "short",
+  "title": "Why do we sleep?",
+  "category": "human_body",
+  "question": "Why do we sleep?",
+  "seconds": 32,
+  "gpu_minutes": 73.9,
+  "judge": {
+   "draft": 0,
+   "funny": 7,
+   "clear": 8,
+   "correct": 9,
+   "safe": 10,
+   "hook": 8,
+   "animatable": 9,
+   "total": 51,
+   "note": "Good flow, funny physical comedy with the toy box and flamingo pose, safe and clear."
+  },
+  "thumb": "data/thumbs/2026-12-09-0551-0.jpg",
+  "youtube_id": "HEXqhLTqDac",
+  "published_at": "2026-12-09T13:00:00Z",
+  "stats": {},
+  "history": []
  }
 ]

@@ -1,0 +1,99 @@
+{
+ "title": "Why do we sleep?",
+ "background_prompt": "A cozy child bedroom with a starry night wallpaper, a small wooden bed, soft glowing nightlight, toys on a shelf, warm and friendly lighting, simple cartoon animation style.",
+ "lines": [
+  {
+   "speaker": "bolt",
+   "text": "Why do we need sleep?"
+  },
+  {
+   "speaker": "owl",
+   "text": "Hoo-hoo! Let's find out!"
+  },
+  {
+   "speaker": "bolt",
+   "text": "I tried sleeping standing up, like a flamingo!"
+  },
+  {
+   "speaker": "bolt",
+   "text": "Then I tried sleeping hanging upside down!"
+  },
+  {
+   "speaker": "bolt",
+   "text": "Then I fell right into the toy box!"
+  },
+  {
+   "speaker": "mia",
+   "text": "Sleep gives our bodies rest so we can grow big and strong."
+  },
+  {
+   "speaker": "mia",
+   "text": "Resting helps your brain sort out the day."
+  },
+  {
+   "speaker": "bolt",
+   "text": "Beep-boop, sleep recharges my batteries!"
+  },
+  {
+   "speaker": "owl",
+   "text": "Can you guess what body part rests the most?"
+  },
+  {
+   "speaker": "mia",
+   "text": "Your brain! Why do we need sleep?"
+  }
+ ],
+ "shots": [
+  {
+   "prompt": "Bolt waves hello with a cheerful smile."
+  },
+  {
+   "prompt": "Bolt tilts his head in curiosity."
+  },
+  {
+   "prompt": "Bolt stands on one foot like a flamingo and wobbles."
+  },
+  {
+   "prompt": "Bolt bends backwards over a pillow."
+  },
+  {
+   "prompt": "Bolt pops up from inside a toy box with toys on his head."
+  },
+  {
+   "prompt": "Bolt hugs a soft pillow tightly."
+  },
+  {
+   "prompt": "Bolt points to his round robot head."
+  },
+  {
+   "prompt": "Bolt does a happy little robot spin."
+  },
+  {
+   "prompt": "Bolt cups his hand to his ear, listening."
+  },
+  {
+   "prompt": "Bolt points forward with a big smile."
+  }
+ ],
+ "key_fact": "Sleep gives our bodies rest so we can grow big and strong.",
+ "on_screen": [
+  "REST AND GROW",
+  "RECHARGE BATTERIES",
+  "SWEET DREAMS"
+ ],
+ "question": "Why do we sleep?",
+ "review": {
+  "judge": {
+   "draft": 0,
+   "funny": 7,
+   "clear": 8,
+   "correct": 9,
+   "safe": 10,
+   "hook": 8,
+   "animatable": 9,
+   "total": 51,
+   "note": "Good flow, funny physical comedy with the toy box and flamingo pose, safe and clear."
+  },
+  "drafts": 5
+ }
+}
