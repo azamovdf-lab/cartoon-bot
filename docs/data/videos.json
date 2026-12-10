@@ -73,5 +73,30 @@
   "published_at": "2026-12-09T13:00:00Z",
   "stats": {},
   "history": []
+ },
+ {
+  "run_id": "2026-12-10-0558-0",
+  "format": "short",
+  "title": "Why do cats purr?",
+  "category": "animals",
+  "question": "Why do cats purr?",
+  "seconds": 29,
+  "gpu_minutes": 68.4,
+  "judge": {
+   "draft": 0,
+   "funny": 8,
+   "clear": 9,
+   "correct": 9,
+   "safe": 10,
+   "hook": 9,
+   "animatable": 9,
+   "total": 54,
+   "note": "Funny jokes, very clear, safe, and engaging hook."
+  },
+  "thumb": "data/thumbs/2026-12-10-0558-0.jpg",
+  "youtube_id": "x9BNqpr1Wjo",
+  "published_at": "2026-12-10T13:00:00Z",
+  "stats": {},
+  "history": []
  }
 ]

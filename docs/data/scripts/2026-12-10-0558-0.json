@@ -1,0 +1,92 @@
+{
+ "title": "Why do cats purr?",
+ "background_prompt": "A bright cozy living room with a fluffy blue rug, a large sunny window, and soft pillows, 3D animated style for kids",
+ "lines": [
+  {
+   "speaker": "bolt",
+   "text": "Why do cats purr?"
+  },
+  {
+   "speaker": "bolt",
+   "text": "Beep-boop, are they mini lawn mowers?"
+  },
+  {
+   "speaker": "bolt",
+   "text": "Do they have car engines inside?"
+  },
+  {
+   "speaker": "bolt",
+   "text": "Or are they just making tiny beats?"
+  },
+  {
+   "speaker": "owl",
+   "text": "Hoo-hoo! Cats purr when they feel very happy and safe."
+  },
+  {
+   "speaker": "mia",
+   "text": "Just like you smile when you are glad, cats purr to show joy."
+  },
+  {
+   "speaker": "bolt",
+   "text": "Beep-boop, that's amazing! A happy cat is a purring cat."
+  },
+  {
+   "speaker": "mia",
+   "text": "Quick quiz! Do cats purr when happy or sad?"
+  },
+  {
+   "speaker": "bolt",
+   "text": "Happy! Why do cats purr?"
+  }
+ ],
+ "shots": [
+  {
+   "prompt": "Bolt waves happily at the camera with a big smile"
+  },
+  {
+   "prompt": "Bolt holds a toy lawn mower and looks confused"
+  },
+  {
+   "prompt": "Bolt taps his metal chest like a car engine"
+  },
+  {
+   "prompt": "Bolt dances clumsily to an imaginary beat"
+  },
+  {
+   "prompt": "Bolt points up and nods his head with wide eyes"
+  },
+  {
+   "prompt": "Bolt places both hands on his chest and smiles warmly"
+  },
+  {
+   "prompt": "Bolt jumps up in the air with joy"
+  },
+  {
+   "prompt": "Bolt leans forward and cups his ear to listen"
+  },
+  {
+   "prompt": "Bolt spins around in a circle and giggles"
+  }
+ ],
+ "key_fact": "Cats purr to show they feel happy and safe.",
+ "on_screen": [
+  "LAWN MOWER?",
+  "HAPPY CATS PURR",
+  "QUIZ TIME!"
+ ],
+ "question": "Why do cats purr?",
+ "review": {
+  "judge": {
+   "draft": 0,
+   "funny": 8,
+   "clear": 9,
+   "correct": 9,
+   "safe": 10,
+   "hook": 9,
+   "animatable": 9,
+   "total": 54,
+   "note": "Funny jokes, very clear, safe, and engaging hook."
+  },
+  "drafts": 5
+ }
+}
