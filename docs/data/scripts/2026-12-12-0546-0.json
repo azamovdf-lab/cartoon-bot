@@ -1,0 +1,92 @@
+{
+ "title": "How does a bicycle move?",
+ "background_prompt": "A bright sunny backyard with green grass, a white wooden fence, and colorful flower pots, simple vector animation style",
+ "lines": [
+  {
+   "speaker": "bolt",
+   "text": "How do bikes pedal themselves?"
+  },
+  {
+   "speaker": "mia",
+   "text": "Bikes don't pedal, Bolt. Your feet push the pedals to turn the wheels."
+  },
+  {
+   "speaker": "bolt",
+   "text": "I will feed the pedals a banana!"
+  },
+  {
+   "speaker": "bolt",
+   "text": "I will tickle the pedals!"
+  },
+  {
+   "speaker": "bolt",
+   "text": "I will wear the pedals as shoes!"
+  },
+  {
+   "speaker": "owl",
+   "text": "Hoo-hoo! Pushing pedals turns the wheels, and turning wheels make the bike move."
+  },
+  {
+   "speaker": "mia",
+   "text": "Your pushing legs make the wheels roll forward."
+  },
+  {
+   "speaker": "bolt",
+   "text": "Pushing pedals makes the wheels roll! Beep-boop, that's amazing!"
+  },
+  {
+   "speaker": "owl",
+   "text": "Quiz time! What turns the bicycle wheels? Pause... Your feet!"
+  }
+ ],
+ "shots": [
+  {
+   "prompt": "Bolt waves hello to the camera and looks curious"
+  },
+  {
+   "prompt": "Bolt tilts his head and looks surprised"
+  },
+  {
+   "prompt": "Bolt holds a banana up to a bicycle pedal"
+  },
+  {
+   "prompt": "Bolt wiggles his fingers and tickles a bicycle pedal"
+  },
+  {
+   "prompt": "Bolt puts his foot onto a bicycle pedal like a shoe"
+  },
+  {
+   "prompt": "Bolt nods happily and flaps his arms gently"
+  },
+  {
+   "prompt": "Bolt points at the bicycle wheels spinning"
+  },
+  {
+   "prompt": "Bolt spins around in a happy circle"
+  },
+  {
+   "prompt": "Bolt points forward and smiles at the camera"
+  }
+ ],
+ "key_fact": "Pushing the pedals with your feet turns the wheels to make the bicycle move.",
+ "on_screen": [
+  "PUSH THE PEDALS",
+  "TURN THE WHEELS",
+  "BIKES MOVE!"
+ ],
+ "question": "How does a bicycle move?",
+ "review": {
+  "judge": {
+   "draft": 0,
+   "funny": 8,
+   "clear": 9,
+   "correct": 10,
+   "safe": 10,
+   "hook": 8,
+   "animatable": 9,
+   "total": 54,
+   "note": "Great humor for kids, clear concept, completely safe and factually correct."
+  },
+  "drafts": 2
+ }
+}
