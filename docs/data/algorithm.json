@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T05:46:05Z",
+ "updated": "2026-12-13T06:17:14Z",
  "chosen": "machines",
  "method": "UCB1 bandit on log(7-day views)",
  "table": [

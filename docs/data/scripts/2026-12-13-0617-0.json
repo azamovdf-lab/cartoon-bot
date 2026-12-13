@@ -1,0 +1,92 @@
+{
+ "title": "How does a bicycle move?",
+ "background_prompt": "A sunny suburban driveway with green grass and a soft blurry fence, bright daylight, simple cartoon style",
+ "lines": [
+  {
+   "speaker": "bolt",
+   "text": "Why do bikes need pedals?"
+  },
+  {
+   "speaker": "owl",
+   "text": "Hoo-hoo! Let's find out!"
+  },
+  {
+   "speaker": "bolt",
+   "text": "I will feed it yummy metal cookies!"
+  },
+  {
+   "speaker": "mia",
+   "text": "Bikes do not eat food, Bolt."
+  },
+  {
+   "speaker": "mia",
+   "text": "Your feet push the pedals to turn the wheels."
+  },
+  {
+   "speaker": "owl",
+   "text": "Pushing pedals makes the wheels roll forward."
+  },
+  {
+   "speaker": "bolt",
+   "text": "Beep-boop, that's amazing! Pushing pedals makes it roll!"
+  },
+  {
+   "speaker": "mia",
+   "text": "What do your feet push to move a bike?"
+  },
+  {
+   "speaker": "bolt",
+   "text": "The pedals! ...Wait, why do bikes need pedals?"
+  }
+ ],
+ "shots": [
+  {
+   "prompt": "Bolt looks up with big curious eyes and waves his hand."
+  },
+  {
+   "prompt": "Bolt nods happily and spins in a small circle."
+  },
+  {
+   "prompt": "Bolt holds out a metal nut like a cookie and tries to feed the bicycle tire."
+  },
+  {
+   "prompt": "Bolt drops the nut, looks surprised, and scratches his metal head."
+  },
+  {
+   "prompt": "Bolt sits on the bike and pushes the pedals with his feet."
+  },
+  {
+   "prompt": "Bolt spins his arms like bicycle wheels and laughs."
+  },
+  {
+   "prompt": "Bolt jumps up and down pointing happily at the camera."
+  },
+  {
+   "prompt": "Bolt tilts his head with a question mark pose."
+  },
+  {
+   "prompt": "Bolt puts his hands on his hips and looks confused again."
+  }
+ ],
+ "key_fact": "Pushing the pedals with your feet turns the wheels to move the bicycle.",
+ "on_screen": [
+  "PUSH PEDALS",
+  "WHEELS ROLL",
+  "THAT'S AMAZING!"
+ ],
+ "question": "How does a bicycle move?",
+ "review": {
+  "judge": {
+   "draft": 4,
+   "funny": 8,
+   "clear": 9,
+   "correct": 10,
+   "safe": 10,
+   "hook": 9,
+   "animatable": 9,
+   "total": 55,
+   "note": "Great humor feeding metal cookies to a bike, very clear, excellent hook and animation cues."
+  },
+  "drafts": 5
+ }
+}

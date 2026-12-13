@@ -374,5 +374,34 @@
   "video": null,
   "error": "Kaggle run running. Log tail:\n",
   "finished": "2026-12-12T08:17:10Z"
+ },
+ {
+  "id": "2026-12-13-0617",
+  "started": "2026-12-13T06:17:14Z",
+  "status": "failed",
+  "stages": [
+   {
+    "name": "analytics",
+    "status": "warn",
+    "detail": "'bool' object has no attribute 'isdigit'",
+    "seconds": 0.9
+   },
+   {
+    "name": "script",
+    "status": "ok",
+    "detail": "[machines] How does a bicycle move? (judge total 55)",
+    "seconds": 32.0
+   },
+   {
+    "name": "error",
+    "status": "fail",
+    "detail": "Kaggle run running. Log tail:\n",
+    "seconds": 9035.3
+   }
+  ],
+  "episodes": [],
+  "video": null,
+  "error": "Kaggle run running. Log tail:\n",
+  "finished": "2026-12-13T08:48:22Z"
  }
 ]
