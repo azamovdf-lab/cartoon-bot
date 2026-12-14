@@ -403,5 +403,76 @@
   "video": null,
   "error": "Kaggle run running. Log tail:\n",
   "finished": "2026-12-13T08:48:22Z"
+ },
+ {
+  "id": "2026-12-14-0603",
+  "started": "2026-12-14T06:03:57Z",
+  "status": "ok",
+  "stages": [
+   {
+    "name": "analytics",
+    "status": "warn",
+    "detail": "'bool' object has no attribute 'isdigit'",
+    "seconds": 0.9
+   },
+   {
+    "name": "script",
+    "status": "warn",
+    "detail": "no good draft for: Why does my heart beat?",
+    "seconds": 10.1
+   },
+   {
+    "name": "script",
+    "status": "ok",
+    "detail": "[human_body] Why do we sneeze? Bolt's Big Questions (judge total 54)",
+    "seconds": 11.0
+   },
+   {
+    "name": "clips",
+    "status": "ok",
+    "detail": "9 AI clips, 64 min on Kaggle GPU",
+    "seconds": 3869.3
+   },
+   {
+    "name": "render",
+    "status": "ok",
+    "detail": "31s Short, 10.8 MB",
+    "seconds": 21.5
+   },
+   {
+    "name": "upload",
+    "status": "ok",
+    "detail": "https://youtube.com/shorts/msl33-BtueU",
+    "seconds": 2.2
+   }
+  ],
+  "episodes": [],
+  "video": {
+   "run_id": "2026-12-14-0603-0",
+   "format": "short",
+   "title": "Why do we sneeze? Bolt's Big Questions",
+   "category": "human_body",
+   "question": "Why do we sneeze?",
+   "seconds": 31,
+   "gpu_minutes": 64.4,
+   "judge": {
+    "draft": 3,
+    "funny": 8,
+    "clear": 9,
+    "correct": 9,
+    "safe": 10,
+    "hook": 9,
+    "animatable": 9,
+    "total": 54,
+    "note": "Strong hook, very clear explanation, fun quiz element."
+   },
+   "thumb": "data/thumbs/2026-12-14-0603-0.jpg",
+   "youtube_id": "msl33-BtueU",
+   "published_at": "2026-12-14T13:00:00Z",
+   "stats": {},
+   "history": []
+  },
+  "error": null,
+  "finished": "2026-12-14T07:09:13Z"
  }
 ]

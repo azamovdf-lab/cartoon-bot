@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T06:17:14Z",
- "chosen": "machines",
+ "updated": "2026-12-14T06:03:58Z",
+ "chosen": "human_body",
  "method": "UCB1 bandit on log(7-day views)",
  "table": [
   {

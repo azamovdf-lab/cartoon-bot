@@ -1,0 +1,92 @@
+{
+ "title": "Why do we sneeze? Bolt's Big Questions",
+ "background_prompt": "A bright, cozy children's playroom with colorful toy blocks, soft green carpet, large sunny window, and a wooden shelf of books, simple vector art style, warm lighting",
+ "lines": [
+  {
+   "speaker": "bolt",
+   "text": "Why do we sneeze?"
+  },
+  {
+   "speaker": "owl",
+   "text": "Hoo-hoo! Let's find out!"
+  },
+  {
+   "speaker": "bolt",
+   "text": "My nose tickles when dust tries to sneak inside!"
+  },
+  {
+   "speaker": "mia",
+   "text": "Sneezing pushes dust right out of your nose."
+  },
+  {
+   "speaker": "bolt",
+   "text": "I tried to sneeze away my toy block! Beep-boop, that's amazing!"
+  },
+  {
+   "speaker": "mia",
+   "text": "Your nose is a clean air filter for your body."
+  },
+  {
+   "speaker": "owl",
+   "text": "A big sneeze cleans out the dust fast."
+  },
+  {
+   "speaker": "bolt",
+   "text": "Quiz time! Does a sneeze push dust in or out? Think about it... Out!"
+  },
+  {
+   "speaker": "bolt",
+   "text": "Why do we sneeze?"
+  }
+ ],
+ "shots": [
+  {
+   "prompt": "Bolt waves happily at the camera, blinking his digital eyes."
+  },
+  {
+   "prompt": "Bolt looks up and points excitedly upward with one metallic hand."
+  },
+  {
+   "prompt": "Bolt rubs his round metal nose and scrunches his face."
+  },
+  {
+   "prompt": "Bolt nods his head thoughtfully and smiles."
+  },
+  {
+   "prompt": "Bolt tries to sneeze a toy block off his own head and wobbles."
+  },
+  {
+   "prompt": "Bolt holds up his hands to show a clean open space."
+  },
+  {
+   "prompt": "Bolt claps his hands together in joyful realization."
+  },
+  {
+   "prompt": "Bolt puts his hands on his hips and waits with a big smile."
+  },
+  {
+   "prompt": "Bolt waves goodbye to the camera and spins in a happy circle."
+  }
+ ],
+ "key_fact": "Sneezing pushes dust and germs out of your nose to keep you clean.",
+ "on_screen": [
+  "DUST OUT!",
+  "CLEAN AIR",
+  "ACHOO!"
+ ],
+ "question": "Why do we sneeze?",
+ "review": {
+  "judge": {
+   "draft": 3,
+   "funny": 8,
+   "clear": 9,
+   "correct": 9,
+   "safe": 10,
+   "hook": 9,
+   "animatable": 9,
+   "total": 54,
+   "note": "Strong hook, very clear explanation, fun quiz element."
+  },
+  "drafts": 5
+ }
+}

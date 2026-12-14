@@ -98,5 +98,30 @@
   "published_at": "2026-12-10T13:00:00Z",
   "stats": {},
   "history": []
+ },
+ {
+  "run_id": "2026-12-14-0603-0",
+  "format": "short",
+  "title": "Why do we sneeze? Bolt's Big Questions",
+  "category": "human_body",
+  "question": "Why do we sneeze?",
+  "seconds": 31,
+  "gpu_minutes": 64.4,
+  "judge": {
+   "draft": 3,
+   "funny": 8,
+   "clear": 9,
+   "correct": 9,
+   "safe": 10,
+   "hook": 9,
+   "animatable": 9,
+   "total": 54,
+   "note": "Strong hook, very clear explanation, fun quiz element."
+  },
+  "thumb": "data/thumbs/2026-12-14-0603-0.jpg",
+  "youtube_id": "msl33-BtueU",
+  "published_at": "2026-12-14T13:00:00Z",
+  "stats": {},
+  "history": []
  }
 ]
