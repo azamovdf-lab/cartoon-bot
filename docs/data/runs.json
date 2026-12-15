@@ -474,5 +474,28 @@
   },
   "error": null,
   "finished": "2026-12-14T07:09:13Z"
+ },
+ {
+  "id": "2026-12-15-0557",
+  "started": "2026-12-15T05:57:00Z",
+  "status": "failed",
+  "stages": [
+   {
+    "name": "analytics",
+    "status": "warn",
+    "detail": "'bool' object has no attribute 'isdigit'",
+    "seconds": 0.7
+   },
+   {
+    "name": "error",
+    "status": "fail",
+    "detail": "'list' object has no attribute 'get'",
+    "seconds": 83.9
+   }
+  ],
+  "episodes": [],
+  "video": null,
+  "error": "'list' object has no attribute 'get'",
+  "finished": "2026-12-15T05:58:24Z"
  }
 ]
