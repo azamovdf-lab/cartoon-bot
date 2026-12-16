@@ -123,5 +123,30 @@
   "published_at": "2026-12-14T13:00:00Z",
   "stats": {},
   "history": []
+ },
+ {
+  "run_id": "2026-12-16-0455-0",
+  "format": "short",
+  "title": "Bolt's Big Questions: How does a bicycle move?",
+  "category": "machines",
+  "question": "How does a bicycle move?",
+  "seconds": 30,
+  "gpu_minutes": 63.8,
+  "judge": {
+   "draft": 0,
+   "funny": 7,
+   "clear": 8,
+   "correct": 9,
+   "safe": 10,
+   "hook": 8,
+   "animatable": 9,
+   "total": 51,
+   "note": "Funny silly actions like feeding bananas to tires, clear and correct explanation of bike movement, safe, strong hook."
+  },
+  "thumb": "data/thumbs/2026-12-16-0455-0.jpg",
+  "youtube_id": "KhthqmjCXcc",
+  "published_at": "2026-12-16T13:00:00Z",
+  "stats": {},
+  "history": []
  }
 ]

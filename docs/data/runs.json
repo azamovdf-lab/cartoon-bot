@@ -497,5 +497,70 @@
   "video": null,
   "error": "'list' object has no attribute 'get'",
   "finished": "2026-12-15T05:58:24Z"
+ },
+ {
+  "id": "2026-12-16-0455",
+  "started": "2026-12-16T04:55:36Z",
+  "status": "ok",
+  "stages": [
+   {
+    "name": "analytics",
+    "status": "warn",
+    "detail": "'bool' object has no attribute 'isdigit'",
+    "seconds": 0.9
+   },
+   {
+    "name": "script",
+    "status": "ok",
+    "detail": "[machines] Bolt's Big Questions: How does a bicycle move? (judge total 51)",
+    "seconds": 48.6
+   },
+   {
+    "name": "clips",
+    "status": "ok",
+    "detail": "9 AI clips, 64 min on Kaggle GPU",
+    "seconds": 3831.5
+   },
+   {
+    "name": "render",
+    "status": "ok",
+    "detail": "30s Short, 16.6 MB",
+    "seconds": 28.7
+   },
+   {
+    "name": "upload",
+    "status": "ok",
+    "detail": "https://youtube.com/shorts/KhthqmjCXcc",
+    "seconds": 2.4
+   }
+  ],
+  "episodes": [],
+  "video": {
+   "run_id": "2026-12-16-0455-0",
+   "format": "short",
+   "title": "Bolt's Big Questions: How does a bicycle move?",
+   "category": "machines",
+   "question": "How does a bicycle move?",
+   "seconds": 30,
+   "gpu_minutes": 63.8,
+   "judge": {
+    "draft": 0,
+    "funny": 7,
+    "clear": 8,
+    "correct": 9,
+    "safe": 10,
+    "hook": 8,
+    "animatable": 9,
+    "total": 51,
+    "note": "Funny silly actions like feeding bananas to tires, clear and correct explanation of bike movement, safe, strong hook."
+   },
+   "thumb": "data/thumbs/2026-12-16-0455-0.jpg",
+   "youtube_id": "KhthqmjCXcc",
+   "published_at": "2026-12-16T13:00:00Z",
+   "stats": {},
+   "history": []
+  },
+  "error": null,
+  "finished": "2026-12-16T06:00:48Z"
  }
 ]

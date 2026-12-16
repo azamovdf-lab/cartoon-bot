@@ -1,0 +1,92 @@
+{
+ "title": "Bolt's Big Questions: How does a bicycle move?",
+ "background_prompt": "A sunny suburban driveway with soft green grass, a cheerful mailbox, and colorful sidewalk chalk drawings, bright and inviting children's animation background style",
+ "lines": [
+  {
+   "speaker": "bolt",
+   "text": "Why do bicycles need legs?"
+  },
+  {
+   "speaker": "bolt",
+   "text": "Beep-boop, I tried to tickle the pedals!"
+  },
+  {
+   "speaker": "bolt",
+   "text": "Then I gave the seat a big hug!"
+  },
+  {
+   "speaker": "bolt",
+   "text": "Finally I tried to feed the tires a banana!"
+  },
+  {
+   "speaker": "mia",
+   "text": "Hoo-hoo, bikes move when your feet push the pedals down!"
+  },
+  {
+   "speaker": "mia",
+   "text": "Pushing the pedals turns the wheels round and round."
+  },
+  {
+   "speaker": "owl",
+   "text": "Your feet push the pedals to make the bike roll."
+  },
+  {
+   "speaker": "bolt",
+   "text": "Can you guess what turns the wheels? Your feet!"
+  },
+  {
+   "speaker": "bolt",
+   "text": "Why do bicycles need legs?"
+  }
+ ],
+ "shots": [
+  {
+   "prompt": "Bolt waves happily at the camera"
+  },
+  {
+   "prompt": "Bolt tickles the air with both hands"
+  },
+  {
+   "prompt": "Bolt hugs a bicycle seat tightly"
+  },
+  {
+   "prompt": "Bolt holds out a yellow banana looking confused"
+  },
+  {
+   "prompt": "Bolt nods with a big smile and points forward"
+  },
+  {
+   "prompt": "Bolt spins in a happy circle"
+  },
+  {
+   "prompt": "Bolt points to his own feet"
+  },
+  {
+   "prompt": "Bolt holds a hand to his ear listening"
+  },
+  {
+   "prompt": "Bolt waves goodbye and winks"
+  }
+ ],
+ "key_fact": "Pushing the pedals with your feet makes the bicycle wheels turn and move.",
+ "on_screen": [
+  "PUSH THE PEDALS",
+  "WHEELS TURN",
+  "FEET MAKE IT MOVE"
+ ],
+ "question": "How does a bicycle move?",
+ "review": {
+  "judge": {
+   "draft": 0,
+   "funny": 7,
+   "clear": 8,
+   "correct": 9,
+   "safe": 10,
+   "hook": 8,
+   "animatable": 9,
+   "total": 51,
+   "note": "Funny silly actions like feeding bananas to tires, clear and correct explanation of bike movement, safe, strong hook."
+  },
+  "drafts": 4
+ }
+}
