@@ -1,0 +1,92 @@
+{
+ "title": "How do fish breathe underwater?",
+ "background_prompt": "A bright sunny kids bedroom with toy blocks, a colorful rug, and a big blue fishbowl on a wooden table, simple cartoon style, soft lighting",
+ "lines": [
+  {
+   "speaker": "bolt",
+   "text": "Why do fish never wear raincoats?"
+  },
+  {
+   "speaker": "owl",
+   "text": "Hoo-hoo! Let's find out!"
+  },
+  {
+   "speaker": "bolt",
+   "text": "I brought a straw to share my juice!"
+  },
+  {
+   "speaker": "mia",
+   "text": "Silly Bolt, fish do not use straws!"
+  },
+  {
+   "speaker": "mia",
+   "text": "Fish breathe invisible air hidden inside the water using gills."
+  },
+  {
+   "speaker": "bolt",
+   "text": "Beep-boop, that's amazing! Water has air inside it for fish."
+  },
+  {
+   "speaker": "owl",
+   "text": "Gills take in that water air so fish can breathe."
+  },
+  {
+   "speaker": "bolt",
+   "text": "Can you guess? Do fish breathe air in the water?"
+  },
+  {
+   "speaker": "bolt",
+   "text": "Yes they do! Why do fish never wear raincoats?"
+  }
+ ],
+ "shots": [
+  {
+   "prompt": "Bolt waves hello and looks up curiously"
+  },
+  {
+   "prompt": "Bolt tilts his head in surprise"
+  },
+  {
+   "prompt": "Bolt holds up a juice straw and smiles"
+  },
+  {
+   "prompt": "Bolt giggles and shakes his head"
+  },
+  {
+   "prompt": "Bolt points happily at a toy fish"
+  },
+  {
+   "prompt": "Bolt claps his hands with excitement"
+  },
+  {
+   "prompt": "Bolt nods wisely and touches his chest"
+  },
+  {
+   "prompt": "Bolt puts his hand to his ear listening"
+  },
+  {
+   "prompt": "Bolt spins around happily and waves"
+  }
+ ],
+ "key_fact": "Fish breathe invisible air hidden inside the water using special parts called gills.",
+ "on_screen": [
+  "FISH GILLS",
+  "WATER AIR",
+  "BREATHE EASY"
+ ],
+ "question": "How do fish breathe underwater?",
+ "review": {
+  "judge": {
+   "draft": 3,
+   "funny": 7,
+   "clear": 8,
+   "correct": 8,
+   "safe": 9,
+   "hook": 8,
+   "animatable": 8,
+   "total": 48,
+   "note": "Very clear, funny hook, simple actions, and scientifically accurate concept for young kids."
+  },
+  "drafts": 5
+ }
+}
