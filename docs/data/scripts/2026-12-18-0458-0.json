@@ -1,0 +1,92 @@
+{
+ "title": "How do fish breathe underwater?",
+ "background_prompt": "A bright cozy colorful kids playroom with a large round blue fishtank in the background, soft warm lighting, simple shapes, highly detailed cartoon style",
+ "lines": [
+  {
+   "speaker": "bolt",
+   "text": "Why don't fish wear tiny snorkels?"
+  },
+  {
+   "speaker": "owl",
+   "text": "Hoo-hoo! Let's find out! Fish breathe underwater using special parts called gills."
+  },
+  {
+   "speaker": "bolt",
+   "text": "Are gills like little underwater bicycle pumps?"
+  },
+  {
+   "speaker": "mia",
+   "text": "Not quite, Bolt! Gills take oxygen right out of the water."
+  },
+  {
+   "speaker": "bolt",
+   "text": "Beep-boop, that's amazing! Water has hidden breathing air inside!"
+  },
+  {
+   "speaker": "mia",
+   "text": "Just like bubbles in fizzy soda, water holds invisible oxygen for fish."
+  },
+  {
+   "speaker": "owl",
+   "text": "Gills catch that air so fish can breathe easily!"
+  },
+  {
+   "speaker": "bolt",
+   "text": "Quiz time! What helps a fish breathe underwater? Pause and think!"
+  },
+  {
+   "speaker": "bolt",
+   "text": "Gills! Now tell me, why don't fish wear tiny snorkels?"
+  }
+ ],
+ "shots": [
+  {
+   "prompt": "Bolt waving happily at the camera with a big smile"
+  },
+  {
+   "prompt": "Bolt looking up in surprise with glowing digital eyes"
+  },
+  {
+   "prompt": "Bolt trying to plug a bicycle pump into a glass of water"
+  },
+  {
+   "prompt": "Bolt nodding his head and pointing a metal finger forward"
+  },
+  {
+   "prompt": "Bolt spinning in a happy circle with arms raised"
+  },
+  {
+   "prompt": "Bolt holding a clear glass of bubbly water and blinking"
+  },
+  {
+   "prompt": "Bolt flapping metal arms like fish fins playfully"
+  },
+  {
+   "prompt": "Bolt leaning forward with a curious questioning expression"
+  },
+  {
+   "prompt": "Bolt pointing proudly at the camera with both hands"
+  }
+ ],
+ "key_fact": "Fish use gills to take invisible oxygen right out of the water.",
+ "on_screen": [
+  "FISH GILLS",
+  "WATER OXYGEN",
+  "BREATHE DEEP"
+ ],
+ "question": "How do fish breathe underwater?",
+ "review": {
+  "judge": {
+   "draft": 3,
+   "funny": 8,
+   "clear": 8,
+   "correct": 9,
+   "safe": 10,
+   "hook": 9,
+   "animatable": 9,
+   "total": 53,
+   "note": "Very funny hook about snorkels and great fizzy soda analogy for oxygen."
+  },
+  "drafts": 4
+ }
+}
