@@ -1,0 +1,78 @@
+{
+ "title": "What is inside the Earth? Bolt's Big Questions",
+ "background_prompt": "A bright cozy children's playroom with colorful toy blocks, a soft round rug, and a big window showing green trees, simple clean shapes, soft warm lighting, 3D animated style",
+ "lines": [
+  {
+   "speaker": "bolt",
+   "text": "What is inside the Earth?"
+  },
+  {
+   "speaker": "bolt",
+   "text": "Are there yummy cheese caves down there?"
+  },
+  {
+   "speaker": "owl",
+   "text": "Hoo-hoo! Let's find out! The deep inside of Earth is hot melted rock."
+  },
+  {
+   "speaker": "mia",
+   "text": "Think of a hard-boiled egg. The shell is the ground, and inside is gooey yolk."
+  },
+  {
+   "speaker": "bolt",
+   "text": "Beep-boop, that's amazing! Deep down, our big planet is filled with super hot melted rock."
+  },
+  {
+   "speaker": "mia",
+   "text": "Can you guess what rock turns into when it gets too hot?"
+  },
+  {
+   "speaker": "bolt",
+   "text": "Melted liquid rock!"
+  }
+ ],
+ "shots": [
+  {
+   "prompt": "Bolt leans forward with big curious eyes and waves hello"
+  },
+  {
+   "prompt": "Bolt rubs his tummy and looks hungry"
+  },
+  {
+   "prompt": "Bolt looks surprised and tilts his head"
+  },
+  {
+   "prompt": "Bolt holds up an egg and nods"
+  },
+  {
+   "prompt": "Bolt jumps up and spins with joy"
+  },
+  {
+   "prompt": "Bolt points at the viewer and waits"
+  },
+  {
+   "prompt": "Bolt does a happy little dance and smiles"
+  }
+ ],
+ "key_fact": "The inside of the Earth is made of super hot melted rock.",
+ "on_screen": [
+  "HOT MELTED ROCK",
+  "THE EARTH'S INSIDE",
+  "WHAT IS DOWN THERE?"
+ ],
+ "question": "What is inside the Earth?",
+ "review": {
+  "judge": {
+   "draft": 2,
+   "funny": 7,
+   "clear": 9,
+   "correct": 10,
+   "safe": 10,
+   "hook": 8,
+   "animatable": 9,
+   "total": 53,
+   "note": "Great hook, highly accurate, perfectly safe, and very engaging for kids."
+  },
+  "drafts": 5
+ }
+}

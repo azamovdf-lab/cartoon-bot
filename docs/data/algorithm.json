@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T04:58:34Z",
- "chosen": "animals",
+ "updated": "2026-12-19T04:51:53Z",
+ "chosen": "earth",
  "method": "UCB1 bandit on log(7-day views)",
  "table": [
   {
