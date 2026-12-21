@@ -690,5 +690,46 @@
   "video": null,
   "error": "'list' object has no attribute 'get'",
   "finished": "2026-12-20T04:52:04Z"
+ },
+ {
+  "id": "2026-12-21-0510",
+  "started": "2026-12-21T05:10:40Z",
+  "status": "failed",
+  "stages": [
+   {
+    "name": "analytics",
+    "status": "warn",
+    "detail": "'bool' object has no attribute 'isdigit'",
+    "seconds": 1.1
+   },
+   {
+    "name": "script",
+    "status": "warn",
+    "detail": "no good draft for: Why does my heart beat?",
+    "seconds": 35.9
+   },
+   {
+    "name": "script",
+    "status": "ok",
+    "detail": "[human_body] Why Do We Have Bones? (judge total 57)",
+    "seconds": 13.8
+   },
+   {
+    "name": "clips",
+    "status": "ok",
+    "detail": "9 AI clips, 65 min on Kaggle GPU",
+    "seconds": 3873.4
+   },
+   {
+    "name": "error",
+    "status": "fail",
+    "detail": "module 'torch.jit' has no attribute 'script'",
+    "seconds": 4.9
+   }
+  ],
+  "episodes": [],
+  "video": null,
+  "error": "module 'torch.jit' has no attribute 'script'",
+  "finished": "2026-12-21T06:16:09Z"
  }
 ]

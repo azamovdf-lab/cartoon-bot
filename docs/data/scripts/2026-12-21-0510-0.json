@@ -1,0 +1,92 @@
+{
+ "title": "Why Do We Have Bones?",
+ "background_prompt": "A bright, cozy children's bedroom with colorful toy shelves, a soft green rug, and warm sunlight coming through a clean window.",
+ "lines": [
+  {
+   "speaker": "bolt",
+   "text": "Why do we have bones?"
+  },
+  {
+   "speaker": "owl",
+   "text": "Hoo-hoo! Let's find out!"
+  },
+  {
+   "speaker": "bolt",
+   "text": "Are bones just for wearing spooky Halloween costumes?"
+  },
+  {
+   "speaker": "mia",
+   "text": "Not at all, Bolt! Bones are hard frames inside us."
+  },
+  {
+   "speaker": "mia",
+   "text": "Like a tent pole holds up a tent, your bones hold up your body!"
+  },
+  {
+   "speaker": "bolt",
+   "text": "Beep-boop, without hard bones, we would just wiggle like squishy jelly!"
+  },
+  {
+   "speaker": "mia",
+   "text": "That is right! Bones give us shape and keep us standing tall."
+  },
+  {
+   "speaker": "owl",
+   "text": "Quiz time! What holds your body up like a tent pole? Pause... Bones!"
+  },
+  {
+   "speaker": "bolt",
+   "text": "So why do we have bones?"
+  }
+ ],
+ "shots": [
+  {
+   "prompt": "Bolt points to his chest with a curious and excited expression"
+  },
+  {
+   "prompt": "Bolt tilts his head side to side with a happy look"
+  },
+  {
+   "prompt": "Bolt wraps his arms around himself, pretending to shiver like a spooky ghost"
+  },
+  {
+   "prompt": "Bolt nods happily and holds out his hands in explanation"
+  },
+  {
+   "prompt": "Bolt mimics holding up an invisible tall tent with his hands"
+  },
+  {
+   "prompt": "Bolt wobbles his body side to side like a funny jelly"
+  },
+  {
+   "prompt": "Bolt stands up very straight and tall, smiling big"
+  },
+  {
+   "prompt": "Bolt taps his chin in a thinking pose, then gives a thumbs up"
+  },
+  {
+   "prompt": "Bolt points forward again, asking the opening question once more"
+  }
+ ],
+ "key_fact": "Bones are hard frames inside us that hold our bodies up like tent poles.",
+ "on_screen": [
+  "HARD FRAMES",
+  "TENT POLES",
+  "STAND TALL"
+ ],
+ "question": "Why do we have bones?",
+ "review": {
+  "judge": {
+   "draft": 4,
+   "funny": 8,
+   "clear": 10,
+   "correct": 10,
+   "safe": 10,
+   "hook": 9,
+   "animatable": 10,
+   "total": 57,
+   "note": "Best draft overall. Excellent pacing, clear science, highly engaging for the target age group, and perfectly structured."
+  },
+  "drafts": 5
+ }
+}
