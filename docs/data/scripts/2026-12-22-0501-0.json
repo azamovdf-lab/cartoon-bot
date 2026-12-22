@@ -1,0 +1,92 @@
+{
+ "title": "Why is the sky blue?",
+ "background_prompt": "A bright sunny backyard with green grass, a white picket fence, and fluffy white clouds under a clear blue sky, soft colorful cartoon style",
+ "lines": [
+  {
+   "speaker": "bolt",
+   "text": "Why is the sky blue?"
+  },
+  {
+   "speaker": "owl",
+   "text": "Hoo-hoo! Let's find out!"
+  },
+  {
+   "speaker": "bolt",
+   "text": "I tried painting it blue, but my brush tickled a bird!"
+  },
+  {
+   "speaker": "mia",
+   "text": "Sunlight has all colors. Blue light spreads out the most in our air."
+  },
+  {
+   "speaker": "bolt",
+   "text": "Beep-boop, that's amazing! The blue color spreads everywhere!"
+  },
+  {
+   "speaker": "mia",
+   "text": "Yes, sunlight hits the air and paints the sky blue."
+  },
+  {
+   "speaker": "bolt",
+   "text": "So blue light loves to scatter and fill up the sky."
+  },
+  {
+   "speaker": "owl",
+   "text": "Quick quiz! Does sunlight make the sky blue or green?"
+  },
+  {
+   "speaker": "bolt",
+   "text": "Blue! Why is the sky blue?"
+  }
+ ],
+ "shots": [
+  {
+   "prompt": "Bolt points up at the sky with a curious expression"
+  },
+  {
+   "prompt": "Bolt tilts his head and flaps his metal arms gently"
+  },
+  {
+   "prompt": "Bolt holds a giant paintbrush and sneezes glitter"
+  },
+  {
+   "prompt": "Bolt holds up a glowing prism and smiles"
+  },
+  {
+   "prompt": "Bolt jumps up and down with excitement"
+  },
+  {
+   "prompt": "Bolt points to the blue air around him"
+  },
+  {
+   "prompt": "Bolt spins around happily in a circle"
+  },
+  {
+   "prompt": "Bolt puts his hand to his ear to listen"
+  },
+  {
+   "prompt": "Bolt waves goodbye with a big cheerful grin"
+  }
+ ],
+ "key_fact": "Sunlight hits the air and spreads blue light all over the sky.",
+ "on_screen": [
+  "SUNLIGHT HAS COLORS",
+  "BLUE SPREADS OUT",
+  "SKY IS BLUE"
+ ],
+ "question": "Why is the sky blue?",
+ "review": {
+  "judge": {
+   "draft": 4,
+   "funny": 8,
+   "clear": 8,
+   "correct": 9,
+   "safe": 10,
+   "hook": 9,
+   "animatable": 9,
+   "total": 53,
+   "note": "Great hook, funny brushing a bird joke, and very clear science explanation."
+  },
+  "drafts": 5
+ }
+}
