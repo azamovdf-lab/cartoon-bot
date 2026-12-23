@@ -1,0 +1,92 @@
+{
+ "title": "How do fish breathe underwater?",
+ "background_prompt": "A bright underwater coral reef with colorful smiling fish, soft blue water, gentle sunlight rays, and bubbles floating up, cartoon style, simple background",
+ "lines": [
+  {
+   "speaker": "bolt",
+   "text": "How do fish breathe underwater?"
+  },
+  {
+   "speaker": "bolt",
+   "text": "Beep-boop, do fish wear tiny scuba tanks?"
+  },
+  {
+   "speaker": "bolt",
+   "text": "Time to put on my snorkel mask!"
+  },
+  {
+   "speaker": "owl",
+   "text": "Hoo-hoo! Fish use gills to breathe!"
+  },
+  {
+   "speaker": "mia",
+   "text": "Water has invisible air inside it called oxygen."
+  },
+  {
+   "speaker": "mia",
+   "text": "Gills take oxygen right out of the water."
+  },
+  {
+   "speaker": "owl",
+   "text": "Fish gills grab air from water just like you breathe air!"
+  },
+  {
+   "speaker": "bolt",
+   "text": "Can you guess what fish use instead of noses?"
+  },
+  {
+   "speaker": "bolt",
+   "text": "Gills! How do fish breathe underwater?"
+  }
+ ],
+ "shots": [
+  {
+   "prompt": "Bolt points at the water and looks curious"
+  },
+  {
+   "prompt": "Bolt puts a funny giant snorkel mask on his head upside down"
+  },
+  {
+   "prompt": "Bolt taps his snorkel and giggles"
+  },
+  {
+   "prompt": "Bolt flaps his arms like swimming fins"
+  },
+  {
+   "prompt": "Bolt holds up a glass of water and points at tiny bubbles"
+  },
+  {
+   "prompt": "Bolt points to his cheeks like fish gills"
+  },
+  {
+   "prompt": "Bolt nods his head happily"
+  },
+  {
+   "prompt": "Bolt holds up his hand with fingers wiggling as a question mark"
+  },
+  {
+   "prompt": "Bolt spins around cheerfully saying his catchphrase"
+  }
+ ],
+ "key_fact": "Fish use gills to take oxygen out of the water.",
+ "on_screen": [
+  "TINY BUBBLES",
+  "FISH GILLS",
+  "BREATHE WATER"
+ ],
+ "question": "How do fish breathe underwater?",
+ "review": {
+  "judge": {
+   "draft": 1,
+   "funny": 9,
+   "clear": 9,
+   "correct": 10,
+   "safe": 10,
+   "hook": 9,
+   "animatable": 9,
+   "total": 56,
+   "note": "Very engaging, safe, and accurate description of gills and oxygen."
+  },
+  "drafts": 4
+ }
+}

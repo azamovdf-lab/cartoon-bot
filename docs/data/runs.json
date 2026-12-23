@@ -766,5 +766,40 @@
   "video": null,
   "error": "module 'torch.jit' has no attribute 'script'",
   "finished": "2026-12-22T06:10:36Z"
+ },
+ {
+  "id": "2026-12-23-0501",
+  "started": "2026-12-23T05:01:39Z",
+  "status": "failed",
+  "stages": [
+   {
+    "name": "analytics",
+    "status": "warn",
+    "detail": "'bool' object has no attribute 'isdigit'",
+    "seconds": 0.8
+   },
+   {
+    "name": "script",
+    "status": "ok",
+    "detail": "[animals] How do fish breathe underwater? (judge total 56)",
+    "seconds": 52.3
+   },
+   {
+    "name": "clips",
+    "status": "ok",
+    "detail": "9 AI clips, 69 min on Kaggle GPU",
+    "seconds": 4114.2
+   },
+   {
+    "name": "error",
+    "status": "fail",
+    "detail": "module 'torch.jit' has no attribute 'script'",
+    "seconds": 6.4
+   }
+  ],
+  "episodes": [],
+  "video": null,
+  "error": "module 'torch.jit' has no attribute 'script'",
+  "finished": "2026-12-23T06:11:13Z"
  }
 ]
