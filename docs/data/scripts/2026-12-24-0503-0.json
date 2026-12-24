@@ -1,0 +1,85 @@
+{
+ "title": "Bolt's Big Questions: What is inside the Earth?",
+ "background_prompt": "A bright, cozy children's playroom with wooden toys, colorful books on low shelves, and a large round window showing green trees outside, soft morning light, safe and gentle atmosphere",
+ "lines": [
+  {
+   "speaker": "bolt",
+   "text": "What is inside the Earth?"
+  },
+  {
+   "speaker": "bolt",
+   "text": "Beep-boop, is it filled with yummy strawberry jam?"
+  },
+  {
+   "speaker": "mia",
+   "text": "No, Bolt, the Earth is not a giant jelly donut."
+  },
+  {
+   "speaker": "owl",
+   "text": "Hoo-hoo! The Earth is made of rock and hot liquid metal!"
+  },
+  {
+   "speaker": "mia",
+   "text": "Think of the Earth like a boiled egg with solid layers."
+  },
+  {
+   "speaker": "bolt",
+   "text": "So inside our big planet is solid rock and hot liquid metal!"
+  },
+  {
+   "speaker": "owl",
+   "text": "Can you guess what is right at the very center? Pause and think!"
+  },
+  {
+   "speaker": "owl",
+   "text": "It is a super hot metal ball! Beep-boop, that's amazing, what is inside the Earth?"
+  }
+ ],
+ "shots": [
+  {
+   "prompt": "Bolt tilts his head and looks directly at the camera with wide curious eyes"
+  },
+  {
+   "prompt": "Bolt rubs his tummy and pretends to hold a giant spoon happily"
+  },
+  {
+   "prompt": "Bolt shakes his head left and right in a silly, friendly way"
+  },
+  {
+   "prompt": "Bolt flaps his arms gently up and down like a flying owl"
+  },
+  {
+   "prompt": "Bolt holds up a round toy ball and points at it with one finger"
+  },
+  {
+   "prompt": "Bolt claps his metal hands together and nods with a big smile"
+  },
+  {
+   "prompt": "Bolt puts one hand behind his ear to listen closely"
+  },
+  {
+   "prompt": "Bolt spins around in a happy circle and gives a thumbs up"
+  }
+ ],
+ "key_fact": "The Earth is made of rock and hot liquid metal layers, just like a hard-boiled egg.",
+ "on_screen": [
+  "Rock & Metal",
+  "Layered Earth",
+  "Hot Center"
+ ],
+ "question": "What is inside the Earth?",
+ "review": {
+  "judge": {
+   "draft": 4,
+   "funny": 8,
+   "clear": 9,
+   "correct": 10,
+   "safe": 10,
+   "hook": 9,
+   "animatable": 9,
+   "total": 55,
+   "note": "Best overall: perfectly accurate, very safe, highly engaging for the target age."
+  },
+  "drafts": 5
+ }
+}

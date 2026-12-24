@@ -801,5 +801,40 @@
   "video": null,
   "error": "module 'torch.jit' has no attribute 'script'",
   "finished": "2026-12-23T06:11:13Z"
+ },
+ {
+  "id": "2026-12-24-0503",
+  "started": "2026-12-24T05:03:44Z",
+  "status": "failed",
+  "stages": [
+   {
+    "name": "analytics",
+    "status": "warn",
+    "detail": "'bool' object has no attribute 'isdigit'",
+    "seconds": 0.8
+   },
+   {
+    "name": "script",
+    "status": "ok",
+    "detail": "[earth] Bolt's Big Questions: What is inside the Earth? (judge total 55)",
+    "seconds": 10.5
+   },
+   {
+    "name": "clips",
+    "status": "ok",
+    "detail": "8 AI clips, 58 min on Kaggle GPU",
+    "seconds": 3509.9
+   },
+   {
+    "name": "error",
+    "status": "fail",
+    "detail": "module 'torch.jit' has no attribute 'script'",
+    "seconds": 4.6
+   }
+  ],
+  "episodes": [],
+  "video": null,
+  "error": "module 'torch.jit' has no attribute 'script'",
+  "finished": "2026-12-24T06:02:30Z"
  }
 ]
