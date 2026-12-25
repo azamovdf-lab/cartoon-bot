@@ -1,0 +1,85 @@
+{
+ "title": "Why Do We Have Bones?",
+ "background_prompt": "A bright, cozy children's playroom with colorful toy blocks, soft green carpet, and a large window showing a sunny garden, watercolor style",
+ "lines": [
+  {
+   "speaker": "bolt",
+   "text": "Why do we have bones, Mia?"
+  },
+  {
+   "speaker": "bolt",
+   "text": "Can I eat soup without them?"
+  },
+  {
+   "speaker": "mia",
+   "text": "Bones are your body's strong frame."
+  },
+  {
+   "speaker": "owl",
+   "text": "Hoo-hoo! Without bones, you are a noodle!"
+  },
+  {
+   "speaker": "bolt",
+   "text": "Look, I am a noodle robot!"
+  },
+  {
+   "speaker": "mia",
+   "text": "Bones hold you up tall."
+  },
+  {
+   "speaker": "owl",
+   "text": "Bones keep your shape like a tent pole."
+  },
+  {
+   "speaker": "bolt",
+   "text": "Beep-boop, bones are our strong body frames!"
+  }
+ ],
+ "shots": [
+  {
+   "prompt": "Bolt tilts his head and looks very curious"
+  },
+  {
+   "prompt": "Bolt wiggles his arms like a floppy noodle"
+  },
+  {
+   "prompt": "Bolt stands up straight and points to his chest"
+  },
+  {
+   "prompt": "Bolt wobbles side to side like jelly"
+  },
+  {
+   "prompt": "Bolt pretends to be a floppy robot, falling softly"
+  },
+  {
+   "prompt": "Bolt stands tall and stretches his arms up"
+  },
+  {
+   "prompt": "Bolt nods happily and holds a toy tent"
+  },
+  {
+   "prompt": "Bolt jumps up and cheers with a big smile"
+  }
+ ],
+ "key_fact": "Bones are the strong frame that holds our body up.",
+ "on_screen": [
+  "STRONG FRAME",
+  "BODY NOODLE",
+  "BONE POWER"
+ ],
+ "question": "Why do we have bones?",
+ "review": {
+  "judge": {
+   "draft": 1,
+   "funny": 7,
+   "clear": 8,
+   "correct": 9,
+   "safe": 10,
+   "hook": 8,
+   "animatable": 8,
+   "total": 50,
+   "note": "Clear, concise, and very kid-friendly with great pacing."
+  },
+  "drafts": 4
+ }
+}
