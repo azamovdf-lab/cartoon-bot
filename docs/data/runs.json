@@ -877,5 +877,40 @@
   "video": null,
   "error": "module 'torch.jit' has no attribute 'script'",
   "finished": "2026-12-25T06:05:45Z"
+ },
+ {
+  "id": "2026-12-26-0456",
+  "started": "2026-12-26T04:56:51Z",
+  "status": "failed",
+  "stages": [
+   {
+    "name": "analytics",
+    "status": "warn",
+    "detail": "'bool' object has no attribute 'isdigit'",
+    "seconds": 0.6
+   },
+   {
+    "name": "script",
+    "status": "ok",
+    "detail": "[water] Why Does Ice Float? (judge total 55)",
+    "seconds": 18.8
+   },
+   {
+    "name": "clips",
+    "status": "ok",
+    "detail": "8 AI clips, 133 min on Kaggle GPU",
+    "seconds": 7979.6
+   },
+   {
+    "name": "error",
+    "status": "fail",
+    "detail": "module 'torch.jit' has no attribute 'script'",
+    "seconds": 4.5
+   }
+  ],
+  "episodes": [],
+  "video": null,
+  "error": "module 'torch.jit' has no attribute 'script'",
+  "finished": "2026-12-26T07:10:15Z"
  }
 ]

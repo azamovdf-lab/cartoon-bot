@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T05:06:27Z",
- "chosen": "human_body",
+ "updated": "2026-12-26T04:56:52Z",
+ "chosen": "water",
  "method": "UCB1 bandit on log(7-day views)",
  "table": [
   {

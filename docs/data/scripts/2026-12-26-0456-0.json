@@ -1,0 +1,85 @@
+{
+ "title": "Why Does Ice Float?",
+ "background_prompt": "A bright cozy kitchen with a window showing a sunny green yard, simple table, no characters",
+ "lines": [
+  {
+   "speaker": "bolt",
+   "text": "Why does ice float on water?"
+  },
+  {
+   "speaker": "bolt",
+   "text": "Beep-boop! I will karate-chop this ice cube to sink it!"
+  },
+  {
+   "speaker": "bolt",
+   "text": "Hiyah! Splash! Oh, it popped right back up again!"
+  },
+  {
+   "speaker": "owl",
+   "text": "Hoo-hoo! Ice floats because water gets puffy when it freezes!"
+  },
+  {
+   "speaker": "mia",
+   "text": "Yes, frozen water is lighter than liquid water."
+  },
+  {
+   "speaker": "mia",
+   "text": "Just like a fluffy jacket, ice is full of tiny air spaces."
+  },
+  {
+   "speaker": "bolt",
+   "text": "Ice floats because it is lighter than water!"
+  },
+  {
+   "speaker": "owl",
+   "text": "Quiz time! Does ice sink or float? Think, then tell me... why does ice float?"
+  }
+ ],
+ "shots": [
+  {
+   "prompt": "Bolt waves happily at the camera"
+  },
+  {
+   "prompt": "Bolt winds up a funny little karate chop"
+  },
+  {
+   "prompt": "Bolt gets splashed and looks surprised with blinking eyes"
+  },
+  {
+   "prompt": "Bolt points up and nods his round head"
+  },
+  {
+   "prompt": "Bolt holds an ice cube and smiles"
+  },
+  {
+   "prompt": "Bolt hugs the ice cube gently"
+  },
+  {
+   "prompt": "Bolt jumps up with joy"
+  },
+  {
+   "prompt": "Bolt tilts his head and waits patiently"
+  }
+ ],
+ "key_fact": "Ice floats because frozen water is lighter than liquid water.",
+ "on_screen": [
+  "WHY ICE FLOATS?",
+  "PUFFY & LIGHT",
+  "IT FLOATS!"
+ ],
+ "question": "Why does ice float?",
+ "review": {
+  "judge": {
+   "draft": 1,
+   "funny": 8,
+   "clear": 9,
+   "correct": 10,
+   "safe": 10,
+   "hook": 9,
+   "animatable": 9,
+   "total": 55,
+   "note": "Fun karate chop action that kids will love, clear explanation using the 'puffy jacket' analogy."
+  },
+  "drafts": 4
+ }
+}
