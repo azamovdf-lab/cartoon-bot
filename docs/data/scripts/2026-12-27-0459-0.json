@@ -1,0 +1,85 @@
+{
+ "title": "Why is the Sun so hot?",
+ "background_prompt": "A bright and sunny green backyard with colorful flowers and a soft blue sky, animated style",
+ "lines": [
+  {
+   "speaker": "bolt",
+   "text": "Beep-boop! Is the Sun made of giant spicy chili peppers?"
+  },
+  {
+   "speaker": "owl",
+   "text": "Hoo-hoo! Let's find out! The Sun is a giant ball of glowing gas."
+  },
+  {
+   "speaker": "bolt",
+   "text": "Gas? Like a silly burp?"
+  },
+  {
+   "speaker": "mia",
+   "text": "Not that kind! Think of the Sun like a giant space heater."
+  },
+  {
+   "speaker": "mia",
+   "text": "It makes heat and light to warm up our whole Earth."
+  },
+  {
+   "speaker": "bolt",
+   "text": "So the giant space heater keeps us cozy and warm!"
+  },
+  {
+   "speaker": "bolt",
+   "text": "Quiz time! Is the Sun a giant chilly ice cube or a giant heater?"
+  },
+  {
+   "speaker": "bolt",
+   "text": "Beep-boop, it is a giant heater!"
+  }
+ ],
+ "shots": [
+  {
+   "prompt": "Bolt waving and looking up with wide, curious eyes"
+  },
+  {
+   "prompt": "Bolt nodding happily and pointing up at the sky"
+  },
+  {
+   "prompt": "Bolt holding a pretend chili pepper and sneezing"
+  },
+  {
+   "prompt": "Bolt pretending to warm his metal hands by a heater"
+  },
+  {
+   "prompt": "Bolt spinning in a circle with a happy smile"
+  },
+  {
+   "prompt": "Bolt giving a thumbs up with both hands"
+  },
+  {
+   "prompt": "Bolt tilting his head and blinking waiting for an answer"
+  },
+  {
+   "prompt": "Bolt jumping up with joy and waving goodbye"
+  }
+ ],
+ "key_fact": "The Sun is a giant ball of glowing gas that acts like a space heater for Earth.",
+ "on_screen": [
+  "GIANT BALL OF GAS!",
+  "SPACE HEATER!",
+  "WARM EARTH!"
+ ],
+ "question": "Why is the Sun so hot?",
+ "review": {
+  "judge": {
+   "draft": 3,
+   "funny": 8,
+   "clear": 8,
+   "correct": 9,
+   "safe": 10,
+   "hook": 9,
+   "animatable": 9,
+   "total": 53,
+   "note": "Very funny chili pepper hook, highly engaging for the target age group."
+  },
+  "drafts": 4
+ }
+}
