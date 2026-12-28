@@ -1,0 +1,92 @@
+{
+ "title": "Why does bread rise?",
+ "background_prompt": "A bright cozy kitchen with a wooden table, flour jar, and a warm oven, colorful, simple vector style, 2D animation background",
+ "lines": [
+  {
+   "speaker": "bolt",
+   "text": "Why does bread puff up big?"
+  },
+  {
+   "speaker": "owl",
+   "text": "Hoo-hoo! Tiny yeast makes bubbles inside!"
+  },
+  {
+   "speaker": "bolt",
+   "text": "I am tiny yeast! Watch me puff!"
+  },
+  {
+   "speaker": "bolt",
+   "text": "Oops, my tummy just went beep-boop!"
+  },
+  {
+   "speaker": "mia",
+   "text": "Yeast is like a tiny bread helper."
+  },
+  {
+   "speaker": "mia",
+   "text": "It eats sugar and makes gas bubbles."
+  },
+  {
+   "speaker": "owl",
+   "text": "Those trapped gas bubbles make the dough rise high."
+  },
+  {
+   "speaker": "bolt",
+   "text": "Gas bubbles make bread rise like a balloon!"
+  },
+  {
+   "speaker": "bolt",
+   "text": "Why does bread puff up big?"
+  }
+ ],
+ "shots": [
+  {
+   "prompt": "Bolt tilts his head up, looking curious and pointing at a loaf of bread"
+  },
+  {
+   "prompt": "Bolt nods and flaps his little metal arms happily"
+  },
+  {
+   "prompt": "Bolt tries to puff out his round metal chest and wobbles sideways"
+  },
+  {
+   "prompt": "Bolt looks down at his belly and giggles, waving one hand"
+  },
+  {
+   "prompt": "Bolt smiles and nods, holding up a small measuring spoon"
+  },
+  {
+   "prompt": "Bolt points excitedly at a bowl of dough on the table"
+  },
+  {
+   "prompt": "Bolt claps his hands together in delight"
+  },
+  {
+   "prompt": "Bolt jumps up and down with both arms raised high"
+  },
+  {
+   "prompt": "Bolt tilts his head up again, looking curious and pointing at the bread"
+  }
+ ],
+ "key_fact": "Yeast creates tiny gas bubbles that make bread rise.",
+ "on_screen": [
+  "TINY YEAST!",
+  "GAS BUBBLES!",
+  "BREAD RISES!"
+ ],
+ "question": "Why does bread rise?",
+ "review": {
+  "judge": {
+   "draft": 1,
+   "funny": 7,
+   "clear": 8,
+   "correct": 8,
+   "safe": 10,
+   "hook": 8,
+   "animatable": 9,
+   "total": 50,
+   "note": "Very engaging, great pacing, funny actions for a 6-year-old, accurate science and completely safe."
+  },
+  "drafts": 4
+ }
+}
