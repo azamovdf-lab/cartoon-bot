@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T05:20:57Z",
- "chosen": "food_science",
+ "updated": "2026-12-29T05:59:20Z",
+ "chosen": "weather",
  "method": "UCB1 bandit on log(7-day views)",
  "table": [
   {
