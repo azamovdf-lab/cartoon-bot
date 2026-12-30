@@ -1,0 +1,92 @@
+{
+ "title": "Why does bread rise?",
+ "background_prompt": "A cozy, bright kids' kitchen with wooden counters, a window showing green trees, soft morning light, simple cartoon style.",
+ "lines": [
+  {
+   "speaker": "bolt",
+   "text": "Beep-boop! Why does bread lift itself up?"
+  },
+  {
+   "speaker": "bolt",
+   "text": "I tried lifting it with my little metal hands!"
+  },
+  {
+   "speaker": "bolt",
+   "text": "I tried lifting it with a tiny crane!"
+  },
+  {
+   "speaker": "bolt",
+   "text": "And I tried lifting it by tickling the dough!"
+  },
+  {
+   "speaker": "mia",
+   "text": "Bread rises because tiny yeast bubbles puff up inside."
+  },
+  {
+   "speaker": "owl",
+   "text": "Hoo-hoo! Tiny yeast makes cozy gas pockets that grow!"
+  },
+  {
+   "speaker": "mia",
+   "text": "Like blowing air into a balloon, the gas makes dough rise big."
+  },
+  {
+   "speaker": "bolt",
+   "text": "So tiny gas bubbles make bread rise up high!"
+  },
+  {
+   "speaker": "owl",
+   "text": "Quick quiz! What puffs up the dough? Pause. Yeast bubbles!"
+  }
+ ],
+ "shots": [
+  {
+   "prompt": "Bolt waves happily and tilts his head."
+  },
+  {
+   "prompt": "Bolt tries to lift a loaf of bread with his metal hands and wobbles."
+  },
+  {
+   "prompt": "Bolt holds a tiny toy crane over the bread."
+  },
+  {
+   "prompt": "Bolt wiggles his fingers, tickling the bread dough and laughing."
+  },
+  {
+   "prompt": "Bolt points excitedly at a rising lump of dough."
+  },
+  {
+   "prompt": "Bolt cups his hands around his chest to show something puffing up."
+  },
+  {
+   "prompt": "Bolt mimes blowing up a big balloon with his hands."
+  },
+  {
+   "prompt": "Bolt jumps up happily in the air."
+  },
+  {
+   "prompt": "Bolt puts his hand to his ear listening, then smiles broadly."
+  }
+ ],
+ "key_fact": "Bread rises because tiny yeast bubbles puff up inside the dough.",
+ "on_screen": [
+  "YEAST BUBBLES",
+  "GAS POCKETS",
+  "BREAD RISES"
+ ],
+ "question": "Why does bread rise?",
+ "review": {
+  "judge": {
+   "draft": 0,
+   "funny": 7,
+   "clear": 9,
+   "correct": 10,
+   "safe": 10,
+   "hook": 8,
+   "animatable": 9,
+   "total": 53,
+   "note": "Great pacing, safe, clear, and perfectly accurate science for kids."
+  },
+  "drafts": 5
+ }
+}

@@ -998,5 +998,40 @@
   "video": null,
   "error": "'list' object has no attribute 'get'",
   "finished": "2026-12-29T06:01:06Z"
+ },
+ {
+  "id": "2026-12-30-0507",
+  "started": "2026-12-30T05:07:50Z",
+  "status": "failed",
+  "stages": [
+   {
+    "name": "analytics",
+    "status": "warn",
+    "detail": "'bool' object has no attribute 'isdigit'",
+    "seconds": 0.8
+   },
+   {
+    "name": "script",
+    "status": "ok",
+    "detail": "[food_science] Why does bread rise? (judge total 53)",
+    "seconds": 67.0
+   },
+   {
+    "name": "clips",
+    "status": "ok",
+    "detail": "9 AI clips, 72 min on Kaggle GPU",
+    "seconds": 4297.2
+   },
+   {
+    "name": "error",
+    "status": "fail",
+    "detail": "module 'torch.jit' has no attribute 'script'",
+    "seconds": 6.7
+   }
+  ],
+  "episodes": [],
+  "video": null,
+  "error": "module 'torch.jit' has no attribute 'script'",
+  "finished": "2026-12-30T06:20:42Z"
  }
 ]
