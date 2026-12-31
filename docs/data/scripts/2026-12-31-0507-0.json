@@ -1,0 +1,92 @@
+{
+ "title": "How do plants drink water?",
+ "background_prompt": "A bright sunny garden with green grass, colorful flowers, and a wooden fence, simple cartoon style.",
+ "lines": [
+  {
+   "speaker": "bolt",
+   "text": "Do plants use a tiny metal straw?"
+  },
+  {
+   "speaker": "owl",
+   "text": "Hoo-hoo! Let's find out!"
+  },
+  {
+   "speaker": "bolt",
+   "text": "Beep-boop, I brought a big bendy straw for this flower!"
+  },
+  {
+   "speaker": "bolt",
+   "text": "I tried a spoon, a cup, and now my nose!"
+  },
+  {
+   "speaker": "mia",
+   "text": "Plants drink water through roots under the dirt like a sponge."
+  },
+  {
+   "speaker": "mia",
+   "text": "Roots soak up water from the soil to feed the whole plant."
+  },
+  {
+   "speaker": "bolt",
+   "text": "Roots are sponges that drink water from the dirt!"
+  },
+  {
+   "speaker": "mia",
+   "text": "Do plants drink water with leaves or roots? Pause and think!"
+  },
+  {
+   "speaker": "bolt",
+   "text": "Roots! Do plants use a tiny metal straw?"
+  }
+ ],
+ "shots": [
+  {
+   "prompt": "Bolt points at a flower and looks confused"
+  },
+  {
+   "prompt": "Bolt waves happily"
+  },
+  {
+   "prompt": "Bolt tries to plug a big straw into a flower stem and wobbles"
+  },
+  {
+   "prompt": "Bolt holds a silly long straw up to his own nose and crosses his eyes"
+  },
+  {
+   "prompt": "Bolt points down at the ground"
+  },
+  {
+   "prompt": "Bolt nods happily"
+  },
+  {
+   "prompt": "Bolt jumps up and down with joy"
+  },
+  {
+   "prompt": "Bolt holds his hand to his ear listening"
+  },
+  {
+   "prompt": "Bolt points at the flower and smiles"
+  }
+ ],
+ "key_fact": "Plants drink water through their roots like a sponge in the dirt.",
+ "on_screen": [
+  "Tiny straw?",
+  "Roots drink water!",
+  "Quiz time!"
+ ],
+ "question": "How do plants drink water?",
+ "review": {
+  "judge": {
+   "draft": 0,
+   "funny": 8,
+   "clear": 9,
+   "correct": 9,
+   "safe": 10,
+   "hook": 8,
+   "animatable": 9,
+   "total": 53,
+   "note": "Very cute and clear concept, funny bits with the straw on the nose, good pacing for young kids."
+  },
+  "drafts": 5
+ }
+}
