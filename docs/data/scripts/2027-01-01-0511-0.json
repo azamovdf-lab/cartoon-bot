@@ -1,0 +1,92 @@
+{
+ "title": "Why do we have bones?",
+ "background_prompt": "A bright cozy child bedroom with toy shelves, soft morning sunlight, simple wooden floor, highly detailed, cartoon style",
+ "lines": [
+  {
+   "speaker": "bolt",
+   "text": "Why do we have bones?"
+  },
+  {
+   "speaker": "bolt",
+   "text": "Are bones just handles for my robot arms?"
+  },
+  {
+   "speaker": "owl",
+   "text": "Hoo-hoo! Let's find out!"
+  },
+  {
+   "speaker": "mia",
+   "text": "Bones are hard frames that hold our soft bodies up tall."
+  },
+  {
+   "speaker": "mia",
+   "text": "Without bones, we would wiggle like wet noodles!"
+  },
+  {
+   "speaker": "bolt",
+   "text": "Like a floppy noodle robot!"
+  },
+  {
+   "speaker": "owl",
+   "text": "Your strong bones keep you standing tall."
+  },
+  {
+   "speaker": "mia",
+   "text": "Quiz time! What keeps us from being floppy noodles?"
+  },
+  {
+   "speaker": "bolt",
+   "text": "Bones! Beep-boop, that's amazing! Why do we have bones?"
+  }
+ ],
+ "shots": [
+  {
+   "prompt": "Bolt waves happily at the camera, blinking eyes"
+  },
+  {
+   "prompt": "Bolt tries to bend his metal arm completely in half like a noodle, looking confused"
+  },
+  {
+   "prompt": "Bolt points forward with one finger, smiling widely"
+  },
+  {
+   "prompt": "Bolt stands straight and taps his chest proudly"
+  },
+  {
+   "prompt": "Bolt slouches down low to the floor like a limp noodle, giggling"
+  },
+  {
+   "prompt": "Bolt wobbles his entire body back and forth clumsily"
+  },
+  {
+   "prompt": "Bolt jumps up a few inches with excitement"
+  },
+  {
+   "prompt": "Bolt cups his hand to his ear, listening for an answer"
+  },
+  {
+   "prompt": "Bolt spins in a happy little circle, arms raised"
+  }
+ ],
+ "key_fact": "Bones are hard frames that hold our bodies up tall so we do not wiggle like noodles.",
+ "on_screen": [
+  "STRONG BONES",
+  "NOT NOODLES!",
+  "STAND TALL"
+ ],
+ "question": "Why do we have bones?",
+ "review": {
+  "judge": {
+   "draft": 0,
+   "funny": 8,
+   "clear": 9,
+   "correct": 10,
+   "safe": 10,
+   "hook": 9,
+   "animatable": 10,
+   "total": 56,
+   "note": "Great pacing, very funny noodle visual, clear and accurate science, safe for kids."
+  },
+  "drafts": 5
+ }
+}
