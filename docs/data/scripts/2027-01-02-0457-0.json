@@ -1,0 +1,85 @@
+{
+ "title": "Why does bread rise?",
+ "background_prompt": "A bright cozy farmhouse kitchen with wooden counters and flour jars, simple animation style",
+ "lines": [
+  {
+   "speaker": "bolt",
+   "text": "Why does bread rise up high?"
+  },
+  {
+   "speaker": "mia",
+   "text": "Tiny living yeast bubbles make the dough grow bigger."
+  },
+  {
+   "speaker": "bolt",
+   "text": "Is yeast waking up from a nap?"
+  },
+  {
+   "speaker": "owl",
+   "text": "Hoo-hoo! It eats sugar and makes tiny gas bubbles."
+  },
+  {
+   "speaker": "mia",
+   "text": "Those gas bubbles trap air and push the bread up."
+  },
+  {
+   "speaker": "bolt",
+   "text": "Tiny gas bubbles puff the bread like a pillow!"
+  },
+  {
+   "speaker": "mia",
+   "text": "Yeast gas makes dough rise every single time."
+  },
+  {
+   "speaker": "bolt",
+   "text": "Beep-boop, that is amazing! Can you tell me why..."
+  }
+ ],
+ "shots": [
+  {
+   "prompt": "Bolt points to a bowl of dough and looks curious"
+  },
+  {
+   "prompt": "Bolt nods happily and holds a small measuring cup"
+  },
+  {
+   "prompt": "Bolt tilts his head and touches his antenna"
+  },
+  {
+   "prompt": "Bolt flaps his hands like wings and smiles"
+  },
+  {
+   "prompt": "Bolt mimes inflating cheeks like a balloon"
+  },
+  {
+   "prompt": "Bolt hugs the dough bowl and spins around"
+  },
+  {
+   "prompt": "Bolt gives a thumbs up to the camera"
+  },
+  {
+   "prompt": "Bolt waves goodbye and points upward"
+  }
+ ],
+ "key_fact": "Yeast creates tiny gas bubbles that push dough upward to rise.",
+ "on_screen": [
+  "YEAST BUBBLES",
+  "GAS LIFTS DOUGH",
+  "BREAD RISES"
+ ],
+ "question": "Why does bread rise?",
+ "review": {
+  "judge": {
+   "draft": 1,
+   "funny": 6,
+   "clear": 9,
+   "correct": 9,
+   "safe": 10,
+   "hook": 8,
+   "animatable": 9,
+   "total": 51,
+   "note": "Clear, accurate science with a good flow and nice visual gags for kids."
+  },
+  "drafts": 4
+ }
+}
